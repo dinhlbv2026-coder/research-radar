@@ -1,0 +1,1078 @@
+{
+  "digital-banking": {
+    "gemini": {
+      "model": "gemini-3.8-flash",
+      "mode": "news_rss",
+      "text": "| # | Xu hướng | Tín hiệu | Một câu vì sao đáng chú ý |\n|---|---|---|---|\n| 1 | Nâng cấp nền tảng ngân hàng doanh nghiệp và ngân hàng ứng dụng AI tại Đông Nam Á | ●●● Mạnh | Xuất hiện hợp đồng công nghệ quy mô 7 triệu USD tại khu vực Đông Nam Á nhằm tái cấu trúc nền tảng giao dịch doanh nghiệp có ứng dụng AI. |\n| 2 | Gia tăng nợ cần chú ý song hành với điểm nghẽn giải ngân vốn chuyển đổi số | ●●● Mạnh | Hơn 253.000 tỷ đồng nợ có nguy cơ chuyển thành nợ xấu tạo áp lực tài chính đối với việc phân bổ dòng vốn cho hạ tầng số. |\n| 3 | Tích hợp định danh số VNeID và chuẩn hóa quy định quản lý tài khoản thanh toán | ●●● Mạnh | Hành lang pháp lý mới ấn định thời điểm áp dụng quy định đóng tài khoản không giao dịch cùng nỗ lực mở rộng liên kết định danh dân cư số. |\n| 4 | Mở rộng dịch vụ tài chính số và ngân hàng số về khu vực nông thôn | ●●○ Trung bình | Các ngân hàng quốc doanh đẩy mạnh đưa hạ tầng công nghệ tài chính về vùng sâu vùng xa nhằm thu hẹp khoảng cách tiếp cận dịch vụ. |\n| 5 | Tăng cường kiểm soát và giới hạn quyền tự chủ của AI trong giao dịch tài chính | ●●○ Trung bình | Cơ quan quản lý và các tổ chức tài chính bắt đầu thiết lập cơ chế giám sát mức độ can thiệp độc lập của AI vào các quyết định tiền tệ. |\n\n#### 1. Nâng cấp nền tảng ngân hàng doanh nghiệp và ngân hàng ứng dụng AI tại Đông Nam Á · ●●● Mạnh\n- Diễn biến: Ngày 14/12/2026, các cơ quan truyền thông quốc tế gồm IBS Intelligence, Business Standard, CXOToday, Free Press Journal và Business Today đồng loạt đưa tin Aurionpro Solutions giành được hợp đồng cung cấp nền tảng iCashpro và chuyển đổi nền tảng ngân hàng doanh nghiệp cho một ngân hàng lớn tại Đông Nam Á [12][14][15][22][23].\n- Bằng chứng định lượng: Giá trị hợp đồng đạt 7 triệu USD với thời hạn thực hiện 5 năm; giá cổ phiếu của Aurionpro Solutions tăng hơn 2% sau thông tin trên, được công bố ngày 14/12/2026 bởi Business Today, CXOToday và Multibagg AI [14][16][23].\n- Insight xã hội/khách hàng: (Diễn giải) Khách hàng doanh nghiệp đòi hỏi hệ thống ngân hàng phải xử lý các luồng tiền phức tạp với tốc độ cao dựa trên AI nhưng vẫn yêu cầu sự cam kết dài hạn từ các nhà cung cấp công nghệ chuyên biệt để giảm thiểu rủi ro gián đoạn.\n- Câu hỏi nghiên cứu tiềm năng: Nền tảng ngân hàng số doanh nghiệp tích hợp AI (biến độc lập) tác động như thế nào đến chi phí vận hành quản trị dòng tiền (biến phụ thuộc) của các doanh nghiệp vừa và nhỏ?\n- Hàm ý kinh doanh: Đội ngũ kinh doanh bảo hiểm thiết kế các gói bảo hiểm nhóm (Group Life) tích hợp trực tiếp vào phân hệ quản lý tiền lương và phúc lợi số trên nền tảng ngân hàng doanh nghiệp đối tác.\n\n#### 2. Gia tăng nợ cần chú ý song hành với điểm nghẽn giải ngân vốn chuyển đổi số · ●●● Mạnh\n- Diễn biến: Ngày 13/12/2026, CafeF cảnh báo về sự gia tăng nợ cần chú ý tại nhiều ngân hàng; tiếp đó ngày 14/12/2026, Thời Báo Ngân Hàng phản ánh thực trạng nguồn vốn dành cho chuyển đổi số vẫn gặp khó khăn trong công tác giải ngân [4][29].\n- Bằng chứng định lượng: Hơn 253.000 tỷ đồng nợ cần chú ý có nguy cơ chuyển thành nợ xấu theo số liệu do CafeF công bố ngày 13/12/2026 [29]; về số liệu cụ thể của nguồn vốn chuyển đổi số chưa giải ngân được: chưa tìm thấy nguồn xác nhận [4].\n- Insight xã hội/khách hàng: (Diễn giải) Doanh nghiệp và ngân hàng gặp mâu thuẫn giữa nhu cầu chi ngân sách cho công nghệ để tăng năng suất và áp lực bảo toàn vốn tự có khi nợ có nguy cơ chuyển xấu tăng cao.\n- Câu hỏi nghiên cứu tiềm năng: Quy mô nợ cần chú ý của ngân hàng thương mại (biến độc lập) tác động ra sao đến tốc độ phê duyệt và giải ngân ngân sách chuyển đổi số nội bộ (biến phụ thuộc)?\n- Hàm ý kinh doanh: Đại lý bảo hiểm chuyển hướng tư vấn sang các sản phẩm bảo vệ tài chính thuần túy và kế hoạch hưu trí có tính cam kết bảo toàn vốn cao, tránh phụ thuộc vào dòng tiền vay tín dụng của khách hàng.\n\n#### 3. Tích hợp định danh số VNeID và chuẩn hóa quy định quản lý tài khoản thanh toán · ●●● Mạnh\n- Diễn biến: Ngày 12/12/2026, Báo Tin nhanh chứng khoán phản ánh quy định cho phép ngân hàng đóng tài khoản không phát sinh giao dịch; ngày 13/12/2026, Vietnam.vn nêu việc mở rộng liên kết định danh VNeID; ngày 14/12/2026, Sacombank công bố củng cố lá chắn an toàn cho hệ sinh thái số theo Thời Báo Ngân Hàng [3][28][39].\n- Bằng chứng định lượng: Mốc thời hạn 3 năm không giao dịch và thời điểm áp dụng quy định đóng tài khoản là từ ngày 01/03/2027, công bố bởi Báo Tin nhanh chứng khoán ngày 12/12/2026 [39]; tỷ lệ liên kết tài khoản qua VNeID: chưa tìm thấy nguồn xác nhận [28].\n- Insight xã hội/khách hàng: (Diễn giải) Khách hàng có xu hướng sàng lọc và chấm dứt sử dụng các tài khoản phụ, chỉ tập trung giao dịch trên tài khoản chính chủ đã đồng bộ căn cước công dân nhằm bảo vệ dữ liệu cá nhân.\n- Câu hỏi nghiên cứu tiềm năng: Mức độ liên kết tài khoản ngân hàng với định danh công dân VNeID (biến độc lập) có ảnh hưởng như thế nào đến tần suất giao dịch thanh toán số định kỳ (biến phụ thuộc)?\n- Hàm ý kinh doanh: Yêu cầu đại lý rà soát và hỗ trợ khách hàng cập nhật căn cước công dân đồng bộ giữa hợp đồng bảo hiểm và tài khoản ngân hàng để đảm bảo lệnh trích nợ tự động thu phí không bị hủy từ năm 2027.\n\n#### 4. Mở rộng dịch vụ tài chính số và ngân hàng số về khu vực nông thôn · ●●○ Trung bình\n- Diễn biến: Từ ngày 12/12/2026 đến ngày 13/12/2026, Báo Thanh Hóa, Thời Báo Ngân Hàng và Tạp chí Khoa học và Công nghệ Việt Nam đưa tin về các hoạt động của Agribank và các đơn vị nhằm đưa tài chính số đến vùng nông thôn, buôn làng xa [26][32][36].\n- Bằng chứng định lượng: Chưa tìm thấy nguồn xác nhận về số liệu tỷ lệ bao phủ hay doanh số cụ thể tại các khu vực này trong danh sách tin [26][32][36].\n- Insight xã hội/khách hàng: (Diễn giải) Người dân khu vực nông thôn (đặc biệt là nông dân tại các tỉnh như vùng Đồng bằng sông Cửu Long) muốn tối giản thủ tục hành chính nhưng vẫn giữ tâm lý e ngại trước các thao tác ứng dụng số phức tạp.\n- Câu hỏi nghiên cứu tiềm năng: Mức độ đơn giản hóa giao diện ứng dụng tài chính (biến độc lập) ảnh hưởng thế nào đến niềm tin sử dụng dịch vụ thanh toán số của người dân khu vực nông thôn (biến phụ thuộc)?\n- Hàm ý kinh doanh: Phối hợp với mạng lưới chi nhánh ngân hàng Agribank địa phương để tổ chức các buổi hội thảo tư vấn trực tiếp kết hợp hướng dẫn cài đặt thanh toán phí bảo hiểm trực tuyến tại các xã, huyện.\n\n#### 5. Tăng cường kiểm soát và giới hạn quyền tự chủ của AI trong giao dịch tài chính · ●●○ Trung bình\n- Diễn biến: Thời Báo Ngân Hàng ngày 14/12/2026 thông tin về việc các ngân hàng siết quyền tự chủ của AI; Báo Lao Động ngày 12/12/2026 nêu phát biểu của Thống đốc Ngân hàng Nhà nước về việc giữ tư duy độc lập khi sử dụng AI; Crowdfund Insider ngày 13/12/2026 cho biết Ngân hàng Quốc tế Kuwait được ngân hàng trung ương nước này phê duyệt ứng dụng AI [2][35][38].\n- Bằng chứng định lượng: Chưa tìm thấy nguồn xác nhận về hạn mức giao dịch hoặc tỷ lệ kiểm soát quyền AI cụ thể trong các tiêu đề tin [2][35][38].\n- Insight xã hội/khách hàng: (Diễn giải) Các nhà quản lý tài chính và người tiêu dùng lo sợ các sai sót từ thuật toán xử lý tự động của AI có thể dẫn đến thất thoát tiền tệ, đòi hỏi phải có sự kiểm chứng và chịu trách nhiệm từ chuyên viên con người.\n- Câu hỏi nghiên cứu tiềm năng: Giới hạn quyền tự chủ của AI trong quyết định tài chính (biến độc lập) tác động như thế nào đến nhận thức về rủi ro hoạt động (biến phụ thuộc) tại các ngân hàng số?\n- Hàm ý kinh doanh: Định vị tư vấn viên là người chịu trách nhiệm thẩm định nhu cầu cuối cùng, sử dụng AI chỉ như công cụ hỗ trợ tính toán bảng minh họa dòng tiền bảo hiểm.\n\n#### Tín hiệu yếu cần theo dõi\n- Ứng dụng công cụ tương tác mới như chuỗi livestream và tối ưu hóa biển quảng cáo ngoài trời (OOH/DOOH) để quảng bá, giáo dục và thúc đẩy chuyển đổi sản phẩm tài chính - ngân hàng - bảo hiểm, công bố ngày 14/12/2026 bởi Thời Báo Ngân Hàng và Advertising Vietnam [7][8].\n- Diễn biến tăng lãi suất huy động cuối năm chạm mốc cao nhất 10% cho kỳ hạn 12 tháng theo phản ánh của Báo Lao Động ngày 13/12/2026, tạo khả năng cạnh tranh hút dòng tiền tiết kiệm từ các kênh ủy thác đầu tư [30].\n- Sự chuyển đổi cấu trúc tổ chức đào tạo của Trường Đại học Ngân hàng TP.HCM sang mô hình 3 trường trực thuộc, công bố ngày 12/12/2026 bởi Báo Tuổi Trẻ, báo hiệu sự thay đổi về quy chuẩn đào tạo nhân sự tài chính số tại khu vực phía Nam [37].",
+      "sources": [
+        {
+          "title": "[1] VietinBank được vinh danh giải thưởng \"Ngân hàng Chuyển đổi số xuất sắc Việt Nam 2026\" - BÁO SÀI GÒN GIẢI PHÓNG (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFRRTm40LUFPM2gwQ1BIdjhFODRmYmo0ODNQRzYta1FDdDNsdnRKNGE1YmhqTVBYbXZkMXJPNG1td2lFRFMxUnlHOWgyWVVNdlFSV2V1X0pzbEREMGRSMFBwQUUwUW0zdXJ5clc1c0dXWVZlckxJYU5FNEhxb3RMSEMzYlZkVkYzM0ktSXJwQjVwcXFkV3ZPcjRKWThBS3JkU1htN29lODZwUEpnZDdieUdVX0ZrQTl3VUZLcTdILXRZZw?oc=5"
+        },
+        {
+          "title": "★ [2] Ngân hàng siết quyền tự chủ của AI trong giao dịch tài chính - Thời Báo Ngân Hàng (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMk5COG8td01rYUhyNnBkOVJIeFM2TTVya29QSVprNTVJb29OOUowODljV1dkQWJjRGJvc1k0dGtBTTdJQlZUTWtMbHdTeEM3akNSbE52UnFxdkRFRkNoTWFUdTdoaXZvN1d2VENkZkphdUdpc3MtNndycFRqdmItcFBXR0ZNbkxyUzlfRThkYi1GbTZqY1NtWTdpQk8xVF91?oc=5"
+        },
+        {
+          "title": "★ [3] SACOMBANK củng cố lá chắn an toàn cho hệ sinh thái số - Thời Báo Ngân Hàng (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlpxczE1bnFEaUo2NGhSQ0duV09hbDZHeTFvWDFKMDBMMWlTMmdYSjlXNWN6WEpwczRxcjNnekNNa09wb0J1MWxtU3ZYaUhBb2FaWUVuUnlyNDd1LWdLYUx6TnBaU0c0bEJOUXdseTBBUzZMSV9iTk5TQ2Jud3F1TDF2ZXJEcUxVQ0l1a2xHT0pSNzBqSVZn?oc=5"
+        },
+        {
+          "title": "★ [4] Vì sao nguồn vốn dành cho chuyển đổi số vẫn khó giải ngân? - Thời Báo Ngân Hàng (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR1oxSlRMUEUxXzRxUjJaQUpDT0FqOFF0c0dRU2N4djlFalRxYjJPZC16TF9UOHRCRWtNTzA3NThNdGdnMDFoeERNZ3RpZVdkeUxTa1FSOE1lamNKMWFqVzlXV1ItTm1UamRjVTc1ZHFvQzlobi1FcEl0dzItQjh5R3NWaGlTVzhzcGkwa0hNTkZOa0VwaUpFWWVscGk?oc=5"
+        },
+        {
+          "title": "[5] Sắp diễn ra Tọa đàm “Ngân hàng Việt Nam trong kỷ nguyên mới: Tăng tốc hiện đại hóa, kiến tạo tương lai” - Thời Báo Ngân Hàng (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRkljLXpCSUwwSHVSajluMUNCcER0dWJPT1liNXhBSlRTMW5CMlBfWUJ0WUMwWWZKaGN2d0ZiQmw2c1ZHVTBqODduS2Fyck9wYUQzcUY5dXVmU2ZNU1JSdmxKcTVfVi1fSjNnS1VkSUt4LVpiRWdaN2NLdnJWeTBlVHp5ZTNLLVA4YVUyVFQtWDRpbkpaeXlrcmVuUkw4MEl1dUNvRXVyVlR5am82czRBdUZtY0JlMXhoUFJwRGc3UTJGZ3hNSFhnQkF4LW55TTlWdGY0Mg?oc=5"
+        },
+        {
+          "title": "[6] VietinBank dẫn dắt dòng vốn, kiến tạo động lực phát triển bền vững - Vietnam+ (VietnamPlus) (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVpYMldKTEY5UWFmNTktUUhodzRVYWhCYzI2dXdkckZwSTdvRmdGU0o4NGVJUVpTYVRzdDZLVmtudFF3LUFfQy11T042dHBEMWF5NkZ3VzZ6cnZqcWw2dHZrQXl6djhPYWpfazdwd2E0X19qNFoxd2V1eFhIRm5GZGc1RGdNRGllQWpNajlrREtPbXotb2luUVpFYS1oOFZKVmtqNHFFQmdleFpD?oc=5"
+        },
+        {
+          "title": "★ [7] Thu hút người dân quan tâm chuyển đổi số, sản phẩm số qua chuỗi livestream - Thời Báo Ngân Hàng (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGpfc2JwN09tM2tILVpHWjBKTFBSNHJHZVZ2QWJyMElhTUpSMU9wLWotek4wZnBTUTdaQ1V1SEtJaDBmTjJORlVtd2RqUy1nbjFKVDFlNkRkMkhSamc5ZzVJcHNtdm9IX1F4cG9ZZEI4dVh3WlMyNHZOemZlSXM1UUJ0RElFbmhsZ3pkS3ZkSE55clVRRE4yU0VxYU1zZzlaWm5pS1VrUnpEeE1JZnNUQmhn?oc=5"
+        },
+        {
+          "title": "★ [8] Tối ưu hóa quảng cáo ngoài trời (OOH/DOOH) và thúc đẩy chuyển đổi cho ngành tài chính, ngân hàng, bảo hiểm - Advertising Vietnam (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSm9yQkVSdXQ1YjU2dURSVS1RRmtza2UtSVBjUEV2VW5ocHR5cVdIYWY4UnlYTTBIUmZoYmQ3d2NYbG9McVA3d1poYldFT2daRVZmLTdaQmFBSkctcld6ZGotSnVwWUEybzVKQ3cyb0hOeFFMVXJINVl4d3J4aVlySFU3aWdwRTU3VDZscUE4OXdwZEZzNmxkbkJId3FVMXdSOGY5aTZwSmYybjg1MDdwX21EbmRva0Nody1hOFFxSTVDTDVoSXVCazYwNnpJY0MtV2cyUHNB?oc=5"
+        },
+        {
+          "title": "[9] Chuyển đổi số tạo động lực tăng trưởng kinh tế - Báo và Phát thanh Truyền hình Hà Nội (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMTJHbHI0WU9uM3U4LVg5WkxZN2hVb2xROWFVdTdTejRtbnptc3Q0N2tnbFA2aUVVNTg0aGhmMzFnSXFfSXhWa0pHRWFqNHBCYWdOQ1VXZmIwam9pN09jMnFjQWpyd3BxYzg4cE1jSExJM0w4R3RJeUthYWtYbkRLb1lDd2w1enhrZXp2a3FTbDJZMXM3V2Rr?oc=5"
+        },
+        {
+          "title": "[10] Techcombank trở thành “Ngân hàng mạnh nhất Việt Nam năm 2026” và Top 300 toàn cầu - Nhaquanly (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYUdpcFM1UDVXT1pJQ3VsZnlqZTA5WGNGbnhvWEE2QU5PMjdhWEpnREU4TnVFRFNYQi1MeEw1MlQyTm9iNG9wcGluVEtrTXNWUTlCUlNZUWp3RHc1SXdWNWdoZDUyeWE4OW9KcUdLTERoQzZ1ZFBlekpLMUxCcnJkVDNKNkx5eE5jeU1HX0JVWmlJdHBpLVhreGxhaTFFSEFJcVhnNUZmelZrMFZEWGIwd2FR?oc=5"
+        },
+        {
+          "title": "[11] Da Nang activates new growth drivers to \"welcome the eagles\" (large investors). - Vietnam.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVkQwU1NfTHR4bmtnaW5qcWhMa18wNkNIdjN1bjVpNk5GRHNFMU5SN0k0VjFxM0pPSEJtYjM2OE1NaFptcnJUakdWdUh2RVU2UkNBVUVGY2xobG1xd1Y5QXRSUnRBWUNNcGo1YnlydS0wbmdGM2ZJTFJBdVZlVkFDMWFFLUk2aGd1?oc=5"
+        },
+        {
+          "title": "★ [12] Aurionpro secures $7m Southeast Asian banking deal for iCashpro platform - IBS Intelligence (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODlnRWdWQkVhVFozTTkzeXNkVDF0MTJITWMzVUpYTWtRUzhXOHU4S2tOUUpQTUUtUFdvS2ItaXR4aVkzb2tQSkxqUnBGV1F6VGUxcUlONnJ0Ry1IaUxJUXJtWlVtdjFCNmg2YVo3YlQ2T0dXM0RpRkFjc0hKVjVYME1uSHNPSlVZTVByVW9WSHFxNHpoX3NfT3oxTUh6bHVERkhEYTdKLTZQeldpeTVZ?oc=5"
+        },
+        {
+          "title": "[13] India's TBX raises $30 million in Series C funding - TNGlobal (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXVXZEWklZQWFITHdTeER6YU5oSW5QNTJaY1p5eVdkVzhGeEhxd0gzVjZGZmVYeGhDNVc1alpDTlN6MWlSRmpMM1FBbDk1cnhVNV9oUmZrS3I4amQ0SnZtU0J1ZEduZGFveDJiVGREdDd0X2FGWFB5d2Q5LW8?oc=5"
+        },
+        {
+          "title": "★ [14] Aurionpro Secures US$7 Million Order from a Leading Southeast Asian Bank to Transform its Corporate Banking Platform - CXOToday.com (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU0s2cjRybEM4UDhTMmpvNHprY1Z0MGxYMVo0VFdIbEtFWE1zSWVGSU9pSlc4Si1LcEd4bGlPa21ycTg0V0FaaGdpa1NPZUV5VkNTR3RTc2FvUnJBb3hhRFc0bEQ4Nmx3N1ZuSFdNN2RGdDU0TFFYSVowOUYyaHl0YkV1WF9PcGlZa05BbEVZbFdyM2NqdEpiN1BIVjNRV3RDV3k0NzdFR1M3WVZsekVMZjNmQWJTRmVuTUhkenhWT1A4bnFNRzFXanRHOU9rajlYZzRISkxLTldpdWFzZV9wNm00eDFkT3M?oc=5"
+        },
+        {
+          "title": "★ [15] Aurionpro secures $7 million deal to revamp Southeast Asian bank's platform - Business Standard (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM1JkZ3hMVTNhOXpoa0w5Wm1lblRpVmk1Z2J5SWMxMnlybTJ4VFRBc1YxeDJwRkVaWURPQVJjbjlvUGh1eUdEb3VuVDRuM3ZDbUJ5Tk03am1hQW5ndm1IRW5Xa0xnZlRFaFhoTEZCRngtblpDdzZ1dlc0Sm85Z19CaGtRRXV5bmZ3aDZtN1YyLVpuWGlMdnpRajhTXzI2VkpXeGpHLXRwZ0lnMm4tWi0tOWN2ZVFtaE9YS25zTEJMNldJV3NDWmpaejJWVmpLTmhJOXI4S1F0THUxT3fSAeABQVVfeXFMTjlCd3prVkY2S2hqY2NhX3FUS3lSY3NNa0xJNzR1UTZDN1ZzbE1QOGNrcVA0OEFQVEwxUWRVdVlsTTItZ0x2MkNCT2p0N2YtRkFBYnA5SVoxRmhjYzVvRWhYZTRUV2lOOFVQbVpaNHRkZEQ5UFdERmxtWjlGcGV0V0wxUlE2TGI1NTczUlVoRVBzdUdTY1FuSzZWREhqbnJCSnFzV3RxdWI2SjNWbnBEVUU1R3Uyb3lmeE5DWFRiYW1Xb3NvTlVNMlZybUd4eTRCdFVhUS1aZ0FVWm90LVlBODE?oc=5"
+        },
+        {
+          "title": "★ [16] Aurionpro secures US$7 million five-year banking contract - Multibagg AI (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdFR0SjRTZnBSdExubDg0NS1Pc1RONkR5SXByaElxemFDS01LLWU3ODlaOFVhekpLbkxSQ2JQQlVOVVRmd2N1X01KOTBGX1RfaEZjY3Q5ZWw4bHk3NlgtYURKTGlTNEluNkY1bUJMUjZ0YUVaUkRnZHNvbUtCREFfX2ozVy1DYU44akhNTEtJbXh2N1ZwMGRXaC0tNk03QQ?oc=5"
+        },
+        {
+          "title": "[17] Aurionpro Solutions Wins US$7 Million Southeast Asia Bank Order - Multibagg AI (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkRCVk11OGk4VW5qb2JxSU9VdmVRaDhzNHNhVS1ueFhmc2pMMnBCQWNmNURpQnNSd2NzVExINVh6OEx5M3gtMTRBRTVqbWZTOEhuNTBnT3NxLU93M1dJS0hLQjYza3d6VUtrSGYzT1ExaGRwcXlvQ3NXYmNlYTVvRDVHZlhxZFZqRXc?oc=5"
+        },
+        {
+          "title": "[18] JurisTech, National Bank of Malawi exchange insights on future of digital lending - Borneo Post (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOamR0dWN2bWdHd1MtX084UmVzYUZLbHp5NWRFa1czUWp4VV9HM3JuWmdhaGg3VFBGRC04QXhwdDJqLWJYZW9OLTRFN2xWeXhkM3p4T09XZjR3bW5JYzlfZFVlMDBlaXJSLXF3a0J6cUx6cThaVFAwbnJDRnkybkppVnpNUWlrazAwMTQzWVU0WUZYbTNPWEVoRG1JSHY4UEZieGt4UG9tWTlwNGpFbkpzbVZmT0RxU3FZRnJUa2ZaNA?oc=5"
+        },
+        {
+          "title": "[19] Aurionpro Solutions US$7M Southeast Asia Bank Order Explained - Kalkine India (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdW9HUllTMEJxTmprLU9IVjZMZlpnNE4zU1M3M0x4eHhOQ1owRVVlZlk4Q0hlX292REtRV1U0dUdDVUpHTUFoWUNFZWt5NVFpUTVyaFZteWpqNkY3dGhKbzk4VU5jSU5rZGNnZVVta0thZmh4Skt5SWduQjFqbENoU1N0QndISG9meW9hUzE1TVpqT0pkQS13ZFlIamxDR2pfNlAzYnZmSFFXT1hTWU9PZFZfSk40UXNsdUl1VVppWVJXOVcwelprS0ktVQ?oc=5"
+        },
+        {
+          "title": "[20] SeABank was honored as “Asia’s Leading Trusted Brand for Customer Experience 2026”. - Vietnam.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXNmd3FybVV0WEJQdlhpQktpb2NEZHA5MXRRSmVwOUpScmgxS1o1bDVCVzhQcjczWDRZZjF0NDZHcFJ4OXVON2lhVFM5QVlHWVV5OUhNWVJPa0lYaGFwSUtFZkhqMVczVGtWYmxlWG9OR3RTT3g4YU1DSUNZeVBiOEtROThmQi1rLWlKdlFJSGktMTlWQTNNMUM4UHhLanVmMU1RdWZxNXZfbVF5RWd3MllXbWM?oc=5"
+        },
+        {
+          "title": "[21] Agribank 2026: Impressions of honor, affirming the position of the national brand - Laodong.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnhjX0Q5dnBWQzRpVDFJUWZGLXZVOGhfZVVmeGVKQzdMTkRZRmdma3VmRWtuLUtldURVb2NweHZNNGpDWHZEZ3hsclZzVnBZTTVPaUkteHkteElUVlVJZmltczV1dUl1MTdHdFBTMzNfYTc0SHFIemVlWEtjSjBKc0hUdTc0SUFPcGNmdmJZdlVGQVhOb2JSbEF4aTZhcTU2MDVlaG5JQ1FrNHFmUWc0V1AtTV9uZWF2SWw2SWcyaw?oc=5"
+        },
+        {
+          "title": "★ [22] Aurionpro Solutions Expands Global Footprint With $7 Million Deal, Bets Big On AI-Driven Banking - Free Press Journal (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV2ZvcUxldUNnZmdhVDN3YmhpbmpYWERnY0YwZlNFT3RoMnRUZTRaY1d6SmVkdGpfRXdWc1lmT1k0OWRWMzlZMVZoaXZxMTJmUHF2ang2NWhuNDV3REhSXzFUT0IxV2JNdkxuaGpPb2dhZEFBd0Y5OXc3bmV5cGNuSVhtSnBWdVY1NFRXd295RXZWeFN6WjAzT1N2ZUw3QkRicmZ5U19fMXYzeTZhWTNlU0l3aWFreTZDZl9XeC1lT2xJRTFtMThqT2dDS282cXJWVWh2cTdoeTZsVXl0dGVyRXFWYXTSAeoBQVVfeXFMUHdZSm1wOS00SHBnWms0UEhqWlQtSWxUWGFCODlKNld5WDNBalhDWFRrMzJWUjZaUUlMYlFUZlBfWG9tTWNIZkpuUlZRUGlfbjk0Y2prYVBGWUVacGZxeHpVb1hfM3FGeTNHOGdxMDBzRGEzcGRMQnpyLUV3aTB3UnNQTndUcGpxLW1lT1NaRFJuc0FiNHJFOEZxOFpxZ1JVaWlpSXo3MWRkTHRYRy03Zmp4ODBMRHZpcWhPYmd1THNBWkhESG8zTkI4bHg2Zkp1VzVOZ0ZmbFhjMHJQQzUtdi1tblFqdHMxM1N3?oc=5"
+        },
+        {
+          "title": "★ [23] Aurionpro Solutions shares gain over 2% on $7-million contract win - Business Today (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUswRDctTUdXMFlIN0pyVTB4MGpPOUJpOUprZmNVQnM0YmE2QUxRdkRaMjJ1Q0NkU3pCZ3Y2SVh5WGZjeXRZd2J3SEtFR2IyLVo4aHpXSVJ5ekxMLXMtd1NlQlFpVnh1eGpJUzdCb0RXc2tNdnR1Rk5TUWdJdzZlblR3ckV4Skh3YjNTblM0OHVEX0pISzd2VWhKNlNSdXVOUzFVSU1nanZ1Qi1iS1cySVFTWW1XZ9IBuwFBVV95cUxPQlRab1hLZ2d3YXNlTldGV2w5T1prbXFvYjFENURnbTMzTVFZSDM1ZnlvMGJWRUNkWGREU3pkXzQ1OEFhd0RtaWpycUZCV2ZETHhTbk03OXRhVkd5aFNBeG04S3Ywd1luMWhldDRra29LWi02NWk3aElWaVFJQTFvTW9LNHRVUWg1SThJMVNQOWFnMzVqYXd1TzZtWmVMS2tSWEtRZ0VUOUd6STFCTmJNU0lEUDNDYk9WaDlZ?oc=5"
+        },
+        {
+          "title": "[24] Aurionpro Solutions secures US$7 million order from Southeast Asian bank - Business Upturn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUVITWFmUWhlQVUwMDFQQ2l6bk9ibVF5bDRPelAxZUk4bkZGZG9uOTRuVklQbEU2NkYyVFAxc1RBVGR2SlFrMHpxY2Vfd1NvOWg0NHBmNDJjNDFCRmJ4MHZBbVNKWjJSU1RxeUNPamtwenhLUDEtWGZ4QTNpd1RzSVdMMFdRVG56OG9LYXdkYU9ERzEwRElGQndHNm5ZSGMtTlNqeEdSbTZtdUQyZFE?oc=5"
+        },
+        {
+          "title": "[25] Aurionpro Solutions secures order for Banking Platform transformation - Dailyhunt (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbkJHaFFJQWxzbUxUZmJvSUhTVUcwYVRVTW9jaUtSdzAxNW9TSWdEeHV1cGJXYllISTEwZjVmRHNITmJsTGR4YURCZEdyYlk4eF9xellmYW9fVXFEY1lHd3M5SFdYRkZCN3hrV2Q0b1djR2FjNU5yYkVKc1FmXzNRV1lIaFZFVkFibFZvM2xiX0tEUE5CcGxjWjlQa3N2WC1RM1lzNWxuYklnU3ZGYjB6eE1ZWFM1NUI0NXVnaDJHOE5NMWU1a2JOelFXS3lVd0dORDVMdU9uNVFWcmVYN2YteFhKRlo3U3h1TF9rcEZ3?oc=5"
+        },
+        {
+          "title": "★ [26] Kỳ 2: Đưa ngân hàng số đến những buôn làng xa - Thời Báo Ngân Hàng (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjBSNG5ucG8xZzh6YlRJU1gtZEV2WS1HYkFETG5tWks1TWUyUTB3SzVadlhpOFBua0FOaWpYUEhYU1BUZnZreHZaNlJNUG5EYlhZajBFMnFWaDlrajF6WDAwVWdaZHdrWGl0RklXUmthZkk0ak8xYWswejFTR0g2QXJOdGpOc3pZVVJV?oc=5"
+        },
+        {
+          "title": "[27] Cuối năm, gửi tiết kiệm 1 tỷ đồng ở ngân hàng nào lãi suất cao nhất? - Báo Dân trí (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmhWWFVBazliaE9XdG9ZQl83S1RVWDNILTduN1djNEdrR1BKcmlRaEUwTHFtNTAtMldBcGNJcDhFU3doUC1fS2VncE4xU2VzS1VoeVU5Y0ZCdXdrbkVYZDV3cUtfcVFoU3poUEJfeWVxX2JpaDROVkRfYjFhQjRidDN4X2VlYk5INXdFSlk2SWU2cnprWkprUDc5ZDZjcW1rU0Y1cDFCVG42ZVhrUHZtOVM3bUYzS2k1YngtT1hn?oc=5"
+        },
+        {
+          "title": "★ [28] Liên kết với VNeID - thêm dư địa phát triển ngân hàng số - Vietnam.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3QwTFBnWDgtYVZydU9KYVBGeGhHMjgyYnA2ZWtaNzNHeVFuaHRwald3RUc0LTEtdmFCVU13NzdjUTJ5cXE2c183Uy1oRFZ3SjZfbDFEYWo5ajlDWjFZZTZLWkU5anJ0M01tYVJoUzZZOVEteTR6cDQzel93YUt2WHh1OA?oc=5"
+        },
+        {
+          "title": "★ [29] Nợ cần chú ý tại nhiều ngân hàng tăng rất mạnh, hơn 253.000 tỷ đồng có nguy cơ chuyển thành nợ xấu - CafeF (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajA0R1BndlRULTZKMTExU0c1MXNSOXY4ano0WnFjbXVhblFUY2lFYjhRelE2V2piRTZWbjhpXzhMTEdoRWpUNTlDOGU4V3hsOXVzUUdEdlkxR2ItNTktU2M2cHFVS2haTXhoUUhPcFpMODBhQkVpTmNuYlFHU2Vnd0NFQzNMQ1hFVUZVRUJxNmkwODlJUXhNTVJWRGZHZi1iQmozblNkc2xKM21PZmNPcmNzM0VwU3JNeTJpQVcyUUtNNnBlQ0xGT2tyS1lZZ25NZkE?oc=5"
+        },
+        {
+          "title": "★ [30] Lãi suất ngân hàng hôm nay 13.12: Kỳ hạn 12 tháng cao nhất 10% - Laodong.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzJuVzV4Q0V4bFBmY3BrYU45SlVkTkh6ZEpKRGRORkNHbVpVYVRWdk44eDZ0X1hvYkxkRkxVMVhNelRuMDNCREQyMFp3N0N6dlhEQVQtRTVuenNSM2oxdzBON1l3THVxR2tQT2o5UE9KM1RnNnNsRmItSEI1TjNqVGpzOHZseVAyTkh1QmZwVk01cUNDYl9kS1VBTFVqMDk3YnZZ?oc=5"
+        },
+        {
+          "title": "[31] SHB khởi công Trụ sở chính: Dấu mốc cho hành trình vươn tầm của ngân hàng Việt - Báo Nhân Dân điện tử (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmF5U2hVSm53U3RqX21UM3dyeTg1TkcwUENQTEtaVTg2MVR1d1JESVBkYmVYZ2RwYjFTZTE5d09wOUxRSTFmX1doVV92RDlkU1dPNHZTN2lWbXBFY01JWkFIc1M5d2pLN01lVzFONHhRQzVwbktScl9rbGZhQThrYTdLYUo2dTl2YkZnbjUtdnpHUERIUzNIbTdtZjVhUGpEcDFGR0ZUT0p0ZFJfd0JFVmFUMA?oc=5"
+        },
+        {
+          "title": "★ [32] Agribank đưa tài chính số về nông thôn, thu hẹp khoảng cách công nghệ - Tạp chí KH&CN Việt Nam (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVo3RTloTFhZa3VyZU5uODZVWmthbTJ1cFQ1T1VpaWN0a1hkRThNLUVVcm55OXM2cDdmQTRsQW9QMFM3Vm9QbzFya0xrREVHNmNybk5TNWY1ZlFaeVc3NG43ZTFtNkxUZGFSLUpiTnFjNWlsdWhOQWhGMWxKS29FbEhmZlhjUkVLR0ZJc09sMGFFTGdsVFRwdTdlUF8?oc=5"
+        },
+        {
+          "title": "[33] Đồng hành cùng người lao động từ phúc lợi thiết thực đến chuyển đổi số - Laodong.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVlAtTER0bUprU2h3eFZGai1DR2dTNjNnUzBqUldEYWl5QlpVa1F0Ukp4aThIckhSblhpMkN3RXJoRlBNM2l4MEJLQjF1NG9jVHN2b25fLXlsVmxsTmdPRWtzdmw0SEpQQzBCV3dDOFVMcmRJQkpUckdMa3NGTGI2SnRFaGRvSmN5NVFIc1YxTEtjLWEwSTNyVkNfY0xzYU5jck1tWkkxMFlFYnR6UTFXNw?oc=5"
+        },
+        {
+          "title": "[34] Editor's Take: The Week That Was—Dec 7-12 - DealStreetAsia (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3c4Z3ZpU3hpTUpKOU14cWJ2Y3ctYVdEeEpCb3lXVG16VEhDYjlmVkpmNDA5SlR3VkhJQkllSkk0Q214N2ttQlVGaElYZFZnNGVGNnFmSUtWYXhDV1hNVmFuc09PMWV2Yno0ejM3T1ZTYmh4VHpPNjQzYm43T29hUFNIcUxmLUpUanJ2RmZB?oc=5"
+        },
+        {
+          "title": "★ [35] Kuwait International Bank Gets Central Bank Approval For AI Deployment - Crowdfund Insider (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2FVeWxybjc3emNIdWlaRFZmQWZocm15YnIzV3N0MDdrWjF6YllLWExnVVJOaENOWl93cjhGNklnMlBtSHRoSDVlRDhOTWRoWXpXR2ZCWG1xeHBnVkxMN2tubzg5OEs3eGdnYjFCQTZyakxWdUhyd2JBWHhlVmptY2xjejBhTjJDLVhUOTBqVG1lTzVwZmNGemE3YVNydldGNTZBNVBkQUdDMDVzMWJMcFdHQXFITmVlMDBJ?oc=5"
+        },
+        {
+          "title": "★ [36] Đưa dịch vụ tài chính số đến gần người dân - Báo Thanh Hóa (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFQ4TzV2NnJSTGlCRWIyVmx0bWVqcnlPWXNqMmluRk9QM1NuM2ZtNDQ4X3QyWjRxNE9iUjhoa0N2Y29zTGI2N1BIZk40cllZOEFYTV9rV0otQU5DWWoyblU3dlFVNExiUzJwdTJkOEVBZGU2SmYxZ1ZzOWVmTkRTZFpR?oc=5"
+        },
+        {
+          "title": "★ [37] Trường đại học Ngân hàng TP.HCM chuyển sang mô hình 3 trường trực thuộc - Báo Tuổi Trẻ (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlhWQTc3Mk1tLWV5UmsxM05xVEVMaG9LQllHcVlEZWpBdVBIRmQtUlRNR005YlIyTGZfSG53RUdvTUpKVlhFY3pFV0dJMFFKX3N2R0F5TGVxdU9XV0FrdV9tSjBjZ05tOUtHWlJ0TW1XUl8wdHd6M3pLM2hiQ0pUVTlfSWNKRWVZUThadTRzbWNnWE9hUlVnRG01b01PRDlJS2NmTlFuSFY5UllyczBtendR?oc=5"
+        },
+        {
+          "title": "★ [38] Thống đốc Ngân hàng Nhà nước nhắn nhủ sinh viên giữ tư duy độc lập khi dùng AI - Laodong.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0JHRlllRDdTbGZSWFFwbk9rZHlsYWFpbGx4QlI0czY5dWlsOUtDUnhxX3loYUlWX05zaXR4T0pyNHU0MFVuRWVfTEF2bm82dy1XS0hJLV9BbUdGZWwxZEN6enpzR2I4OUo1cmpuYnBCbmE2UWtxS3RFXzRMLXlaS3A4cHc3a3ZQYVpsTl9CbVFWdnNJaEJXRDVfbkQ0T0xXeUJLVmowbWZ2QXRRMUZEeDVKUHRUZ0pIYUE?oc=5"
+        },
+        {
+          "title": "★ [39] Từ 1/3/2027: Ngân hàng được đơn phương đóng tài khoản 3 năm không giao địch - Tin nhanh chứng khoán (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmp2SXpEUklienU2TldsUWVOeHVMNFdpZnotZWVFOFJnaGNXX2VJbGhKdFlDZnYtREVBa1Q5M0xVd184S3ZDaTBPRzI0bXlTOGF4T0lmNElyQ1ptWEkwdzNyV0RWWVlWYWJSUUZQbFoxbVZxUnN4T0phTXdCdHpxTzRLaU5rWmZUTFpVd3JPZ05tcy02cl9RUFNFYm53SHlBaFVFSUR6c3l5dVFobHJwaTdxUXE2NEZZYmpHdENJONIBuwFBVV95cUxNSUptODJuUWtVZjZ2SmRmR3BiY1lKS0tkV3NoVFYzZWw0UjZ6MFBZWWdXN0tQcFJSQzg5LVZOaGxFbEVyU3RkZVNBanBqN3hiZzhMeHRPRHVHYndDa1FKZ1JickswbU83TUJVNENaclBkbTkyNVNLNk03UVFmNEpuYmNsU0JmdVJrcURVVHhLcnZoNW9FbXVVRGh0bEMwOWpTRHZPeTVocGZGTXR1d1JvRlJPeVBxSEtTTVdr?oc=5"
+        },
+        {
+          "title": "[40] Thống đốc Phạm Đức Ấn dự Lễ kỷ niệm 50 năm thành lập Trường Đại học Ngân hàng TP. Hồ Chí Minh - dangcongsan.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdkxGQlJ6UnFZMGloMmRrbU9jek55cDNZSnRjQ0IyaU1Dck1NR2V1S3F4aVFRZ1B5X3VXYmtiTGhsMFFIMzMyeVdnRFI0ekN6NEE5NENPOHEySm9zOE9iZ3RzOFhMQjdzbklNaW9RaXpHcXBzSWJ1NjdnMGk4NVAwdzRITnlOal9WQkdpTTU0RUNyaFFjZ3AtREd6bTZuc3lrMExURWFVMDFweWtxTWRPUks5Zi1yUjhsaF9oUTNoZkoxS0lPOFVjSm9VSTIxcHc2bzl2OXhmWGNxdzNoQlA2dzRrM25hUFRHUzRj?oc=5"
+        }
+      ],
+      "search_queries": [
+        "ngân hàng số",
+        "chuyển đổi số ngân hàng",
+        "fintech Việt Nam",
+        "digital banking Southeast Asia",
+        "generative AI banking"
+      ],
+      "n_items": 40
+    },
+    "growth": [
+      {
+        "query": "\"digital banking\" AND \"customer experience\"",
+        "series": {
+          "2020": 9,
+          "2021": 17,
+          "2022": 22,
+          "2023": 48,
+          "2024": 92,
+          "2025": 215,
+          "2026": 315
+        },
+        "cagr": 0.8864234657495962,
+        "rel_cagr": 0.7726137438361855,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      },
+      {
+        "query": "\"mobile banking\" AND \"continuance intention\"",
+        "series": {
+          "2020": 4,
+          "2021": 10,
+          "2022": 9,
+          "2023": 16,
+          "2024": 16,
+          "2025": 30,
+          "2026": 42
+        },
+        "cagr": 0.4962778697388448,
+        "rel_cagr": 0.40600600271003784,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      },
+      {
+        "query": "\"generative AI\" AND banking",
+        "series": {
+          "2020": 2,
+          "2021": 1,
+          "2022": 1,
+          "2023": 21,
+          "2024": 78,
+          "2025": 144,
+          "2026": 321
+        },
+        "cagr": 1.3521580450493471,
+        "rel_cagr": 1.210250112994927,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      }
+    ],
+    "top_cited": [
+      {
+        "title": "Impacts of digitization on operational efficiency in the banking sector: Thematic analysis and research agenda proposal",
+        "year": 2024,
+        "cited_by": 257,
+        "doi": "https://doi.org/10.1016/j.jjimei.2024.100230",
+        "source": "International Journal of Information Management Data Insights",
+        "openalex": "https://openalex.org/W4393333713"
+      },
+      {
+        "title": "Continuous intention usage of artificial intelligence enabled digital banks: a review of expectation confirmation model",
+        "year": 2024,
+        "cited_by": 94,
+        "doi": "https://doi.org/10.1108/jeim-11-2023-0617",
+        "source": "Journal of Enterprise Information Management",
+        "openalex": "https://openalex.org/W4401035822"
+      },
+      {
+        "title": "Transforming financial institutions with technology and strategic collaboration: Lessons from banking and capital markets",
+        "year": 2023,
+        "cited_by": 94,
+        "doi": "https://doi.org/10.54660/.ijmrge.2023.4.6.1118-1127",
+        "source": "International Journal of Multidisciplinary Research and Growth Evaluation",
+        "openalex": "https://openalex.org/W4406496271"
+      },
+      {
+        "title": "Green Finance and Fintech Adoption Services among Croatian Online Users: How Digital Transformation and Digital Awareness Increase Banking Sustainability",
+        "year": 2024,
+        "cited_by": 86,
+        "doi": "https://doi.org/10.3390/economies12030054",
+        "source": "Economies",
+        "openalex": "https://openalex.org/W4392058746"
+      },
+      {
+        "title": "Data-Driven approaches to improve customer experience in banking: Techniques and outcomes",
+        "year": 2024,
+        "cited_by": 78,
+        "doi": "https://doi.org/10.51594/ijmer.v6i8.1467",
+        "source": "International Journal of Management & Entrepreneurship Research",
+        "openalex": "https://openalex.org/W4402075083"
+      }
+    ]
+  },
+  "life-insurance": {
+    "gemini": {
+      "model": "gemini-3.8-flash",
+      "mode": "news_rss",
+      "text": "| # | Xu hướng | Tín hiệu | Một câu vì sao đáng chú ý |\n|---|---|---|---|\n| 1 | Toàn ngành đẩy mạnh chi trả quyền lợi và bảo hiểm phi nhân thọ duy trì đà tăng trưởng | ●●● Mạnh | Quy mô bồi thường hơn 100 nghìn tỉ đồng là căn cứ định lượng xác thực nghĩa vụ bảo vệ của ngành trong bối cảnh thị trường cần phục hồi thanh danh. |\n| 2 | Kênh Bancassurance chuyển hướng khai thác chiều sâu và đối mặt chuẩn mực tuân thủ khắt khe | ●●○ Trung bình | Các ngân hàng và cơ quan quản lý chuyển trọng tâm từ tăng trưởng doanh số sang giải quyết mâu thuẫn chấp thuận và bảo vệ khách hàng vay. |\n| 3 | Tái định hình thế hệ đại lý bảo hiểm nhân thọ gắn với nâng cao trải nghiệm khách hàng | ●●○ Trung bình | Trọng tâm chuyển đổi từ số lượng đại lý sang chất lượng tư vấn và đạo đức nghề nghiệp nhằm khôi phục niềm tin tiêu dùng. |\n| 4 | Khối ngoại tái cam kết đầu tư dài hạn thông qua tiếp xúc cơ quan điều hành | ●●○ Trung bình | Lãnh đạo cấp cao tập đoàn bảo hiểm quốc tế làm việc trực tiếp với cơ quan quản lý Việt Nam để tìm kiếm cơ hội mở rộng thị trường. |\n| 5 | Tìm kiếm động lực tăng trưởng từ đa dạng hóa kênh và mở rộng thị trường ngoài trung tâm đô thị | ●●○ Trung bình | Doanh nghiệp bảo hiểm dịch chuyển cách tiếp cận sang các kênh ngoài truyền thống và vươn tới thị trường cấp tỉnh, huyện. |\n\n---\n\n#### 1. Toàn ngành đẩy mạnh chi trả quyền lợi và bảo hiểm phi nhân thọ duy trì đà tăng trưởng · ●●● Mạnh\n- Diễn biến: Ngày 12/12/2026, Báo Cần Thơ [32] và Vietnam.vn [33] công bố dữ liệu về hoạt động chi trả quyền lợi bảo hiểm của toàn ngành và kết quả kinh doanh tích cực của khối phi nhân thọ.\n- Bằng chứng định lượng: Báo Cần Thơ [32] và Vietnam.vn [33] (ngày 12/12/2026) ghi nhận toàn ngành bảo hiểm chi trả 101.839 tỉ đồng quyền lợi; riêng mảng phi nhân thọ đạt mức tăng trưởng hơn 15%. VBI ghi nhận tăng trưởng 36% vào ngày 14/12/2026 theo Tin nhanh chứng khoán [8].\n- Insight xã hội/khách hàng: (Diễn giải) Khách hàng không còn bị thuyết phục bởi các cam kết lợi nhuận đầu tư kỳ vọng; họ tìm kiếm bằng chứng thực tế về việc doanh nghiệp có thực sự bồi thường khi sự kiện bảo hiểm xảy ra hay không.\n- Câu hỏi nghiên cứu tiềm năng: Mức độ minh bạch thông tin chi trả bồi thường của doanh nghiệp bảo hiểm (biến độc lập) tác động như thế nào đến quyết định tái tục hợp đồng của khách hàng cá nhân (biến phụ thuộc)?\n- Hàm ý kinh doanh: Đội ngũ kinh doanh cần tích hợp bảng thống kê chi trả quyền lợi thực tế (101.839 tỉ đồng) vào tài liệu tư vấn thực địa tại khu vực Đồng bằng sông Cửu Long để giải tỏa tâm lý e ngại bị từ chối bồi thường.\n\n#### 2. Kênh Bancassurance chuyển hướng khai thác chiều sâu và đối mặt chuẩn mực tuân thủ khắt khe · ●●○ Trung bình\n- Diễn biến: Ngày 14/12/2026, Thời Báo Ngân Hàng [10] và شبكة تواصل الإخبارية [4] nêu rõ định hướng các ngân hàng chủ động khai thác chiều sâu Bancassurance. Cùng ngày, Bar and Bench [14] phân tích sự thay đổi pháp lý định hình lại hệ sinh thái bancassurance; trước đó ngày 13/12/2026, Livemint [22] đưa tin cơ quan quản lý Ấn Độ xử phạt hành vi thu vượt phí bảo hiểm của khách hàng vay vốn.\n- Bằng chứng định lượng: Cơ quan Quản lý và Phát triển Bảo hiểm Ấn Độ (IRDAI) phạt HDFC Ergo 20 triệu rupee (₹2 crore) và yêu cầu hoàn trả phí cho khách vay (Livemint, 13/12/2026) [22]. Tại Việt Nam, chưa tìm thấy nguồn xác nhận số liệu định lượng cụ thể trong danh sách tin.\n- Insight xã hội/khách hàng: (Diễn giải) Người vay vốn chịu áp lực tài chính dễ bị ép buộc hoặc không nhận thức rõ về tính tự nguyện khi mua bảo hiểm qua ngân hàng, làm xói mòn uy tín của cả tổ chức tín dụng lẫn hãng bảo hiểm.\n- Câu hỏi nghiên cứu tiềm năng: Tính độc lập trong việc thể hiện sự đồng thuận của khách hàng vay vốn (biến độc lập) tác động như thế nào đến tỷ lệ hủy hợp đồng bảo hiểm năm đầu qua kênh bancassurance (biến phụ thuộc)?\n- Hàm ý kinh doanh: Rà soát nghiêm ngặt bước ghi nhận sự tự nguyện của người vay tại các chi nhánh ngân hàng đối tác, kiên quyết loại bỏ chỉ tiêu ép buộc mua bảo hiểm để tránh nguy cơ bị thanh tra và phạt vi phạm.\n\n#### 3. Tái định hình thế hệ đại lý bảo hiểm nhân thọ gắn với nâng cao trải nghiệm khách hàng · ●●○ Trung bình\n- Diễn biến: Ngày 11/12/2026, Báo Dân trí [38] nêu rõ giữ niềm tin khách hàng là bước ngoặt sống còn. Đến ngày 12/12/2026, Thời báo Tài chính Việt Nam [29] đưa tin về việc định hình thế hệ đại lý mới, song song với việc Dai-ichi Life Việt Nam được trao danh hiệu về trải nghiệm khách hàng ghi nhận trên Báo Điện tử An ninh Thủ đô [35].\n- Bằng chứng định lượng: Chưa tìm thấy nguồn xác nhận số liệu đo lường về tỷ lệ đại lý mới hay chỉ số hài lòng khách hàng trong danh sách tin.\n- Insight xã hội/khách hàng: (Diễn giải) Người mua bảo hiểm ngày nay trang bị nhiều kiến thức hơn và đòi hỏi đại lý phải đóng vai trò nhà hoạch định tài chính trung thực, giải thích rõ các điều khoản loại trừ thay vì chỉ tập trung kỹ thuật bán hàng.\n- Câu hỏi nghiên cứu tiềm năng: Năng lực tư vấn giải pháp tài chính của đại lý thế hệ mới (biến độc lập) ảnh hưởng như thế nào đến mức độ tin tưởng vào thương hiệu bảo hiểm nhân thọ (biến phụ thuộc)?\n- Hàm ý kinh doanh: Thay đổi giáo trình tuyển dụng và huấn luyện đại lý tại khu vực phụ trách, chuyển từ đào tạo kỹ năng chốt hợp đồng sang kỹ năng đọc - hiểu điều khoản sản phẩm và phân tích nhu cầu dòng tiền gia đình.\n\n#### 4. Khối ngoại tái cam kết đầu tư dài hạn thông qua tiếp xúc cơ quan điều hành · ●●○ Trung bình\n- Diễn biến: Ngày 11/12/2026, Bộ trưởng Ngô Văn Tuấn tiếp Đoàn công tác cấp cao Tập đoàn Bảo hiểm AIA (Thời báo Tài chính Việt Nam [39]). Đến ngày 12/12/2026, Tin nhanh chứng khoán [34] và Vietnam.vn [36] đưa tin AIA cam kết đầu tư dài hạn tại Việt Nam. Ngày 14/12/2026, Người Quan Sát [5] dẫn lời Chủ tịch Tập đoàn AIA khẳng định Việt Nam có nhiều cơ hội phát triển.\n- Bằng chứng định lượng: Chưa tìm thấy nguồn xác nhận quy mô số vốn đầu tư đăng ký mới trong danh sách tin.\n- Insight xã hội/khách hàng: (Diễn giải) Khách hàng tham gia các hợp đồng dài hạn (15-20 năm) luôn có tâm lý hoang mang về nguy cơ doanh nghiệp bảo hiểm nước ngoài rút vốn hoặc ngừng hoạt động tại thị trường nội địa.\n- Câu hỏi nghiên cứu tiềm năng: Mức độ cam kết vốn dài hạn của doanh nghiệp bảo hiểm vốn ngoại (biến độc lập) tác động như thế nào đến quyết định lựa chọn thương hiệu của khách hàng có thu nhập cao (biến phụ thuộc)?\n- Hàm ý kinh doanh: Cập nhật thông tin đối thoại giữa lãnh đạo doanh nghiệp bảo hiểm quốc tế với cơ quan quản lý Nhà nước vào tài liệu tuyển dụng đại lý và chăm sóc nhóm khách hàng doanh nghiệp, khách hàng ưu tiên.\n\n#### 5. Tìm kiếm động lực tăng trưởng từ đa dạng hóa kênh và mở rộng thị trường ngoài trung tâm đô thị · ●●○ Trung bình\n- Diễn biến: Ngày 14/12/2026, Nhadautu.vn [1] phân tích việc bảo hiểm nhân thọ tìm động lực tăng trưởng từ đa dạng hóa kênh phân phối. Cùng ngày, Advertising Vietnam [11] nêu giải pháp tối ưu hóa quảng cáo ngoài trời (OOH/DOOH) chuyển đổi cho ngành tài chính - bảo hiểm; ET BrandEquity [18] phản ánh Generali Central Life Insurance đẩy mạnh tiếp cận thị trường ngoài đô thị qua OOH.\n- Bằng chứng định lượng: ET BrandEquity (ngày 14/12/2026) ghi nhận chiến dịch OOH của Generali Central Life bao phủ trên 100 thành phố (\"100+ cities\") [18]. Đối với thị trường Việt Nam, chưa tìm thấy nguồn xác nhận số liệu cụ thể trong danh sách tin.\n- Insight xã hội/khách hàng: (Diễn giải) Tỷ lệ thâm nhập bảo hiểm tại các vùng ngoài đô thị lớn (như các tỉnh Tây Nam Bộ) còn khoảng trống; người dân ở đây có thói quen tiếp nhận thông tin từ các phương thức trực quan, dễ nhớ hơn là các nền tảng kỹ thuật số thuần túy.\n- Câu hỏi nghiên cứu tiềm năng: Tần suất tiếp xúc quảng cáo ngoài trời tại địa phương (biến độc lập) tác động như thế nào đến mức độ nhận biết sản phẩm bảo hiểm nhân thọ tại thị trường nông thôn (biến phụ thuộc)?\n- Hàm ý kinh doanh: Đề xuất công ty phân bổ ngân sách tiếp thị thực địa, sử dụng bảng hiệu OOH và tổ chức các hội thảo tư vấn tài chính trực tiếp tại trung tâm các huyện, thị xã thuộc Đồng bằng sông Cửu Long.\n\n---\n\n#### Tín hiệu yếu cần theo dõi\n- **Bảo hiểm nông nghiệp phòng ngừa rủi ro giá:** Tổng cục Quản lý thị trường (14/12/2026) đưa tin Trung Quốc kết hợp bảo hiểm nông nghiệp với hợp đồng tương lai để bảo vệ người sản xuất trước rủi ro giá nông sản [9]. Đây là mô hình gợi mở đáng lưu ý cho khu vực Đồng bằng sông Cửu Long nhằm phát triển các gói sản phẩm bảo an kết hợp rủi ro thị trường hàng hóa.\n- **Rủi ro an ninh mạng tích tụ đe dọa khả năng chi trả:** Insurance Asia (14/12/2026) đặt vấn đề về năng lực của các công ty bảo hiểm khi đối mặt với khủng hoảng tấn công mạng diễn ra đồng loạt [17]. Cần theo dõi rủi ro gián đoạn hệ thống số hóa của các doanh nghiệp bảo hiểm nhân thọ và InsurTech tại Việt Nam.\n- **Lỗ hổng pháp lý trong quản lý thông tin người thụ hưởng:** Báo VnExpress (12/12/2026) phản ánh trường hợp cá nhân tiếp tục đóng phí bảo hiểm cho vợ cũ sau khi ly hôn [30], cho thấy các xung đột gia đình tiềm ẩn và sự lỏng lẻo trong quy trình rà soát người thụ hưởng định kỳ của đội ngũ tư vấn viên.",
+      "sources": [
+        {
+          "title": "★ [1] Bảo hiểm Nhân thọ tìm động lực tăng trưởng từ đa dạng hóa kênh phân phối - Nhadautu.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzFfcVowdXpGM3pWV2F5Z1V2TUhnUElSeS04Z0ZYNDU1YUVNTXE1b0IwZTYxdFo5XzVmSUJNXzZjYWttbE9fTW9jc1VGU3lYZDVySHZMSnJjMHQ4OFFRSy1aN2NXYjN3R2JQcmFwSzZWRjJrV0VMbjNXMnRoN3RTT25sYnV0VHczYlFSRU85SVlmajAxMTJ6eUNtV0xaZTByYnV5ekpBNEQ?oc=5"
+        },
+        {
+          "title": "[2] Từ “tấm khiên rủi ro” đến trụ cột vốn của nền kinh tế - Tin nhanh chứng khoán (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWS1FUmM0dktrSXFhdUlRUFVfc0d2THJ2QUNOeTNFMnVHVE1GSkZRUkRBQTZxems3dkYwVXduZjRnVWdRc2pRV09IQjI1MzRnYV9WeHFFaC1tZGVtaUw0UDVzWVpVYmoxQ1BkaDRZb0s3MWFhYkpWcnNObTFBVHZOMzBfRURWTWZESG1tRHRFR0JFVkNrQ1hubXFhc1pobUk4bi1J0gGfAUFVX3lxTE5xS3lkWm1jMjAyV2RfWU9rRDNLUG9jRzZkN2VkTnVCcGR5bGtUMzJ3MlphMldTTG9pdW9QRUZBSkhfUXJ5TVF5QUttVFNYaDhyc3VaQ1ZOQzVuUWhYaUJ4ZVRYMmdjUThrQXBMdktiTWdwMFlEVkJTQ3pIczliLUUwM1dhWVN5a3pLa2NMdnBSclR5dHB0N29rWVJndmRsRQ?oc=5"
+        },
+        {
+          "title": "[3] FWD Việt Nam vào top 28 nơi làm việc xuất sắc Đông Nam Á - Tin nhanh chứng khoán (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmhjS2xESnRqRGs1ek1FUjdibGhYaVJrblJ1WDU3OUVZdFRFUGtINTJLNUlid1VUYmF1V3NRRTdDUkZQaEZEdkp4R2JzcWljTnV6WW1hc0ZlTTlzVEVkMzhSSE4yU0NqOGhrQ3NqVEdsZG5vWFJXUTMzR0ZKSUliSU9ESEllNGlYVDRIZ19LelBkLUV6ZkxRbjctTFFac0cxUG9qT0RiSUhRQdIBpgFBVV95cUxQWk1na0w5bG5uZkxfM01HZnVmZHZ1X1RJeVBDUnA4UUpGVVZGNUw4bzhURGNsa21sNUlxOXdsRkZrRVBoVlRsT1JFNDRzX0NBd1oyLWk1TC1iSzlMTmNHUW5TSTBzejhLSkZlUjhtejFMRXZXRTFBa1RKbHF2RFBqWkFKUUlPaVJyN3NYUERtei1Ma3RBNGQ0bW1tNlNud3NNdWtseFVn?oc=5"
+        },
+        {
+          "title": "★ [4] Ngân hàng chủ động khai thác chiều sâu Bancassurance - شبكة تواصل الإخبارية (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80V2ZKLWY1d0lZNThhdEZvWHBONWRLMEk3RGVERnkyeDYwdGhrNm10UnU4d0otZi1NMmdrTnk4ekFDcmxBOVhVNTFLUFI1M1AyZ2ZN?oc=5"
+        },
+        {
+          "title": "★ [5] Chủ tịch Tập đoàn AIA: Việt Nam có nhiều cơ hội phát triển thị trường bảo hiểm - Người Quan Sát (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWXlZQlY3Q2UzUkxBYzVqam5yN2Vqc0ZlYU12WllfQ1FadHZIYUozZXJ4ZExlUllUY0R4eXUtMl94T3gyQUhMTF9PSVdXUjhqbXo1SGYtQUhvRTBIUWdMbkFxajQ5SWRLdzU5YXMyVzlmWlc0UllUYmQ5dEpObTdyZTY5cEFQUldNUVJxRlIxU3RuZ3F5N0ZwSUZaOXFIQjlHb0lXUV9Yc3J3bDhFMWhySEF0NA?oc=5"
+        },
+        {
+          "title": "[6] Bảo hiểm PVI: Đón đầu cơ hội trong chu kỳ tăng trưởng mới - Tin nhanh chứng khoán (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlVMRC11LUMyTTNFQlB5WDY3bzQ4R29maFg1VlVwb0xrekc0dTBYOEZibW5OVkdoQ05DR1ZXTEZLOWlaWHRlTWRmN09UQm5QejJNbjhkd09pZWctSUZLa3lzanMxWHBTRkNta0Q3MVphYmxZdFVrTjJUdWRtcmZxSlJFTXFHYlBCcW9wb2hxNTZhWUMzVi1TaUMzM1ZzTnM0T0NocFd30gGmAUFVX3lxTE9KVUxELXUtQzJNM0VCUHlYNjdvNDhHb2ZoWDVWVXBvTGt6RzR1MFg4RmJtbk5WR2hDTkNHVldMRks5aVpYdGVNZGY3T1RCblB6Mk1uOGR3T2llZy1JRktreXNqczFYcFNGQ21rRDcxWmFibFl0VWtOMlR1ZG1yZnFKUkVNcUdiUEJxb3BvaHE1NmFZQzNWLVNpQzMzVnNOczRPQ2hwV3c?oc=5"
+        },
+        {
+          "title": "[7] Bảo hiểm Bảo Việt khẳng định vị thế bằng nội lực và năng lực đổi mới - Tin nhanh chứng khoán (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMTdTRk5KUWhfWkJHR3pRWDc5bGpHZ3JESDNXOEpZc1FMTkFiTEFsVkpwc1dXYUs1TEw4MHdlMGJIVE00NW1jXzVwNm4yWC0xZGVMUmJHVnNEeXFMWXpPQjlLWFBKMEQ3VXF5Tm9VUTBIcGI1SmNqSVA3dWpzMWZZWUJhMXZIeVcxOXc1Vzg1Q19uVktLVlhzemV6SEZrYzdGWHlDYzl3d1BkWnFvNVBMdFdxa0dQUdIBtgFBVV95cUxNMTdTRk5KUWhfWkJHR3pRWDc5bGpHZ3JESDNXOEpZc1FMTkFiTEFsVkpwc1dXYUs1TEw4MHdlMGJIVE00NW1jXzVwNm4yWC0xZGVMUmJHVnNEeXFMWXpPQjlLWFBKMEQ3VXF5Tm9VUTBIcGI1SmNqSVA3dWpzMWZZWUJhMXZIeVcxOXc1Vzg1Q19uVktLVlhzemV6SEZrYzdGWHlDYzl3d1BkWnFvNVBMdFdxa0dQUQ?oc=5"
+        },
+        {
+          "title": "★ [8] VBI tăng trưởng 36%, đẩy mạnh bảo hiểm tài sản - kỹ thuật - Tin nhanh chứng khoán (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeVBHRW9fNjdyTDJSZExScjlWZE40cFdBUmxuRUJycU0tUEtUNnIxQ1Z5MGtDNkdQYVdPMEo5cGlBYVE3QlgxLUJiUm9Ec2pBVWxmczJodUdCWGplWWJiNFI4MjRHVzZtcWoxUnZOZXR3Q0Q2TlJHZkEwVWgtQzg3SXU4SXUydG5aMi1yM1FEejVjb08tcExIdVF6QTVFSUloNVJ0X1Z30gGiAUFVX3lxTFBoMFgtTnJKRGV1cjdmcldwVHJqYVlQMFR3d0dpak53Nm9xZ0l2VE9CdXBNMndsYjNfeWZhbnB4UHFnWHR0VTRNMm1MRUNOVGttVU02UXVXYkI5RVQ3SnAtT29nMWxIRUpaUFVob1Z4TkNuZHV4N0pUY2JuOXEwZUo5a2s2QnBlajZCbUF3dHk4ODh6TEpFNGYxLVkySlJTVEhGUQ?oc=5"
+        },
+        {
+          "title": "★ [9] Trung Quốc: Kết hợp bảo hiểm nông nghiệp với hợp đồng tương lai để bảo vệ người sản xuất trước rủi ro giá - Tổng cục Quản lý thị trường (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQb2JqNWlIdDloSnF4Z1l4NlRMem9CbDZiTFRlb3hyMDlzMnlNdzVvYjFvSUhORDV6UVp2Y3hPekR2UmxzZ2N3Yk5RUmV5TzZNTTBjZE9wSS1ULTFTREYwSDlVdDRmMmU3ekRMZEFIQnVGUWN4TXVpUFIxdE1hOFpHNDU0cEo1UTFUQTVLTUVLUkRpMkFGNF9TYUdaMUwxQjJTejhjS2FsS2dEc1NFdlNlSElOZDNhUjZWOWVQNUwwcUtIMFpWMnNJdXdZTmVlcWNrSjBES1laZU1VMjg3aVkzbUZDZ0MtOWlkM1pVT3RjVERWdw?oc=5"
+        },
+        {
+          "title": "★ [10] Ngân hàng chủ động khai thác chiều sâu Bancassurance - Thời Báo Ngân Hàng (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc21mMHBmWGsxRUxCNlprMVRXNXB1dDRwMTVvUmFGb3dSaG1NVFVuSkZuRjF4UHJTTFU1Q0lXX3RWSFBWa2dfVm1iaUNqS2YwQUtBYjNadEdVR1VURXdrQjI2N1VXZDk0elBzS1RzLUZuMzJTVTh5RzZUcHh1aHQyZF8zRFlJdHRnekFOTDFaS0tzd2lKRFE?oc=5"
+        },
+        {
+          "title": "★ [11] Tối ưu hóa quảng cáo ngoài trời (OOH/DOOH) và thúc đẩy chuyển đổi cho ngành tài chính, ngân hàng, bảo hiểm - Advertising Vietnam (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSm9yQkVSdXQ1YjU2dURSVS1RRmtza2UtSVBjUEV2VW5ocHR5cVdIYWY4UnlYTTBIUmZoYmQ3d2NYbG9McVA3d1poYldFT2daRVZmLTdaQmFBSkctcld6ZGotSnVwWUEybzVKQ3cyb0hOeFFMVXJINVl4d3J4aVlySFU3aWdwRTU3VDZscUE4OXdwZEZzNmxkbkJId3FVMXdSOGY5aTZwSmYybjg1MDdwX21EbmRva0Nody1hOFFxSTVDTDVoSXVCazYwNnpJY0MtV2cyUHNB?oc=5"
+        },
+        {
+          "title": "[12] TP.HCM áp dụng mức lương đóng bảo hiểm xã hội mới từ 1/1/2027 - VnEconomy (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR2hORE40VEplRXNJX2pmZ3NvdjFKSEk3QlRGZWdzeV96Q04zSWlmOV9jV2xSYUIyVXdzWnloRDA5Zk42aFRla1ZPcmhybUE2SFFjcVZ1LXBPN3djUjdtSk5uRHh4ZzBQMG82RG9BVDloSmo3TW9LM1JOQzhLWWpVMDNVR3psOG5SMllF?oc=5"
+        },
+        {
+          "title": "[13] Bảo hiểm Bảo Việt: Gìn giữ nếp nhà Việt qua bộ lịch Tết Đinh Mùi 2027 - Nhadautu.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdTcENDR3pyWHhPdmU5bklzSEk5anNNc1BjRmtiMUJqNWdyVmlybGdNaHV5cTl3RFZWQlNXeWtmTFNZamwzeDR3UEJBeGRySndlRUZGSEUtZW5UUXgxV2o3dTdkczdCTC1uMzlQdDRsaW9sSktNRy1FTVBma1dpR1ZrQmdqVzAyMnFqQVp3bkRaYWlmUWtWbGtxMUx4M2JmRGNB?oc=5"
+        },
+        {
+          "title": "★ [14] The illusion of consent: Regulations reshaping bancassurance distribution ecosystem - Bar and Bench (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOWNkemxiVE5pY1dqTUtQZllCMnZURUM4RGtzdUg2QTdpTXY3ajIydXFOQ05VZThPTlRObGZoWHRaTVpvckpCZFAwRHA0MThvak1ZLWc5LWtkR2tSNXl6ZGJGbEFCMUphb3JGN2EzTUNWNEdpMHVtT2JCdXBYWkh1RHNaalBiczVOaWZVUEhOb3NfeVR2bmRMLTItSmtTdzI4cTZjMzJBVnRGaW9rNHlpM2NvMzVmRjN2YTZCOHBMZVZrR1kyT0QtcTdYa9IB2AFBVV95cUxQUEZuU2MzSU5OeUJwRGdBSTZtSm0tbkRiN3I3N2ZOekY0TVNLaXlCUC1kc04yd2hUdGFmRjFCRXZ2amVyMjJ2SUhSNldmN1pSV2Zva182N3NlM3lvWnN2TjRxOWtnamZvZFR5M0lkV0VYWHdMb1BXU3VYRlBlVGozT3JWNGNncTIzR3I0VEVuYkhXMkVFejlheFQtZGczZGpncE5oZjlNVHN6amZJQ3V3aW5EUXJJZ0dKTlNGbEY5ZEtNTTRXaER2YXpOX2w4SEI3YjNCUW56NWs?oc=5"
+        },
+        {
+          "title": "[15] AIA Singapore appoints new CEO of AIA International Wealth - Asia Insurance Review (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR3BqZkw5M0FYUzhTX211Rkh1RnJzdXgwc0dJUHNaenZBRW93eHFhUkdySk9oLVdUaURCTlNpT2RxTHBac3h3amduUkxNVDVSdS1ZV1FsMkg0dEFiSWZKS2dNRzBGNm9GVXNlN2piWVhpanp3X1RaWnhLWTJld0EwLXh6V09pZEhJZ21Wc243aHg4MmtoZzRtbjl6TFM5ZzhILWZxZ1ctS0gzeEZkWXVPd0lTMF9SRUtldERaYUptcWlrcW9NR2ptOUdsd3N6TzBBSFFqbQ?oc=5"
+        },
+        {
+          "title": "[16] Gain recognition for your insurance excellence at Insurance Asia Awards 2027 - Insurance Asia (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjFOYk82NVlnZGduZlQtbFVLN2FGSFBkblRVMGNwcjFELXgtc3d0MHQwRmxEaktmVFdPaHBvRmd5Y21XZjdDZHk5c1h0NmdDaHpBMXQxeGdwS2JjUU9jZVEwTm5zdWUtQms1RUJJWnZYU0tNLVNyR2ZUbVgySmNFZENRSGpOaVcyUGZxNVhyRHFhbi1VUFRCNllwQ3ZBN3dVY3ZoQ295dVRnQQ?oc=5"
+        },
+        {
+          "title": "★ [17] Can insurers cover a cyber crisis that hits everyone at once? - Insurance Asia (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNl9sNnA4WXhSQUxrcC04dl9EbEN5YjdiY0NCSjl3WjZiTWpIMDdSUXoyLXRXWmpiZWNZSVVvS0dHd1ZnTlpCUUNvbV83bEd6OTNKMm9lTTlOWjJrNzBqYk1zUFJJVVZrV3drdkhSRWtIOEhlTXpjLW1JNFBtelZQczFxMEVCaDk1djI4Z0F6YXVMN1hzVFJfSFVTVkR3bWNQUjlv?oc=5"
+        },
+        {
+          "title": "★ [18] Generali Central Life Insurance bets on non-metro growth with OOH push across 100+ cities - ET BrandEquity (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWWJUVnZ3RktjVDFhbzR0UDN3TDFEb2ZCWTEyUW1yMi1uUmR2RUxDTEFqRFRHTG0yb1B6MkpaNUxGb1hFeko4emliZVZZUEZsOThfa0owb1hibkpLaFdfZFFKX2t4NFdjb2JDeTdHTFY1aVpPNEIxa0V6Sm13cUcteHR0a1dLR1pkcExlV18ya2tnWk52WDdiQ1kwN1o1OU93blgzU3ZkMFE5aXpqQlJ6NGFLZTlwelZwVEhOUG5XZWl4UjNPWWFjSjk0WGd5Mjk4a2luMFBiV1NOTjMyM0Z1VEtmbTF5UFJXSmM0aHBsR2VuOVM5MHd2aDN30gH6AUFVX3lxTFBZYlRWdndGS2NUMWFvNHRQM3dMMURvZkJZMTJRbXIyLW5SZHZFTENMQWpEVEdMbTJvUHoySlo1TEZvWEV6Sjh6aWJlVllQRmw5OF9rSjBvWGJuSktoV19kUUpfa3g0V2NvYkN5N0dMVjVpWk80QjFrRXpKbXdxRy14dHRrV0tHWmRwTGVXXzJra2daTnZYN2JDWTA3WjU5T3duWDNTdmQwUTlpempCUno0YUtlOXB6VnBUSE5QbldlaXhSM09ZYWNKOTRYZ3kyOThraW4wUGJXU05OMzIzRnVUS2ZtMXlQUldKYzRocGxHZW45Uzkwd3ZoM3c?oc=5"
+        },
+        {
+          "title": "[19] Bảo hiểm phi nhân thọ thắng lớn: Chốt sổ 2026 sớm, đặt chỉ tiêu cao cho 2027 - VietnamFinance (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeEpuRFZvXzFMWXpSRXlBZll3ZTJfaHRtLVhyVHdPTzdpWlV3a25MYXI4YUZxUEVJVExnNVNwZjZ4WWNuaDJScTQyMXJuZ09RN3pkZkU0TGY2TS1FQUdabWxVSlNkQ3FFVGdpTHFreGdobnliRGJEQl91Sko4c0s4VGVScDFXXzVQU2NXdkxJenFVT29oUzVIZVlHRnRmaHlNZXcyRk9PMktLdFhWeUhGMENZWQ?oc=5"
+        },
+        {
+          "title": "[20] Đa dạng hóa đầu tư quỹ bảo hiểm xã hội nhằm bảo đảm an toàn nguồn lực an sinh dài hạn - Tạp chí Kinh tế - Tài chính Online (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEd4Nkc3dDd5THdqOC12aEUxWXlRNlI0R21kTmlXNUYyVGprOWdOLWcyVEdpTlF4RlB5d3BURWdVTnBaNnRVRGFHdjRFYWVIV01QcVNMaHY1cFgwVWVqUlp1VVJUVDdyVlU5aXg5akRCWHowS0pyb3U0YmxjNUZsa3NhU1RzNHgtVWpWMzAxSXRUdG9TVGUxRE5fT3Fzaktna3RoaWNaVGN4N3ZLdlVNSWktcjYzWDIzSmdlQjI0VVVUSmRheWNKbnMzYUlvbmJ1Unc?oc=5"
+        },
+        {
+          "title": "[21] Primer: ICICI Lombard General Insurance Company (ICICIGI IN) - Dec 2026 - Smartkarma (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWGM2WWRlMjBRYW9rV3pJYVROc1hwWGRVNkRCYUhpdGVQMnhucUVPc21tMVhudjlJZGRUYXZYUGdhaTRVYWpFaEp4N2dyUTVpX1hPM0QzS0JJTUx0UnpPdWpTWHZTMzlzREdlQW00OHdWVDRpMU1uSWVfVGN6QWlZZnRpenRCdndDaFJUNHRmcFZWekhacUJpdGF5LTdkMWZ1QlFJV2VEODNpSGR3VW1UOEUwVF9ZM0VXWjcxYTJTTG5xYkZZZ0N5YnBtTDhaZw?oc=5"
+        },
+        {
+          "title": "★ [22] IRDAI fines HDFC Ergo ₹2 crore; orders refund of excess premiums to loan customers - Livemint (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXltd3lNUEVnVmVNZUUzSXUzeTNJWElaMUhfeGQ5QVJ5RklBcU1KRUwyWGh4WGVtMUVteF9kWFVhQnBHRnhmOEdNMjgwNkRzejhoRFZCcElCcmktMVlzOTBfanBiMWV1cXAxanpWQjE2T09NT1YzRFJXZzhFVGNsQXRsZnhaTTk1cUhnWEFwNzkxMmNmTWV0d25oQ1ZMUDdYYm4wYURwYmM1ZGxwTG1oSlhPV2ZQdFo5aEU0QWRSTmhxcTZGaGF6aUhGVGotZ2_SAdQBQVVfeXFMUHViOGJ5YXJMNkdxQmxGMENJc1ZtTW1yajdWMjhRTXFUaWJpSm9YSVl0aG5Zakk1WExWX2dpTUUzdVp5VURNbUYxdVFnNl95MzhPSVdNNG1TX0pJbVo5dW1DZndKbHdZWnlWQXl2TXkzQ0taZlVLdkxmdnBERzQzSGF1bE9FSEttbk9rUm1HMHhkcVN4ZWtUdGoyTzNHOW0xaU9DX1BQejh5eUdXdHNZRjVzRlE3bU92WV92Y3JxZmZzVG9CaHU2ak9KT3ROWHFiUlJ2Mk0?oc=5"
+        },
+        {
+          "title": "[23] CreditSights expects sharp drop in Kyobo Life’s 2026 profit - Insurance Asia (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzd1aGhNNktGSWZHcDNlVGFlV0cyREJMZkI4NGRCM04taER6Y2RIZlVkX3VPaDE3NFRRR0lHWnVUNnQ3bDVZaDJ3a3dveU1OZDF5cFo1bWNzNkFSWk9MUlFzMlpleGhuWGZUZzkyY0ZkSUotam0xT01QdUtjeDhteFdWZ05pZ3RyWUFRTDJ3X0oyOUZlYzZidVFjalZTdnR1?oc=5"
+        },
+        {
+          "title": "[24] AM Best expects Korean Re to sustain underwriting profits - Insurance Asia (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2FvSDN2NmhFcTdmb0pETU1DbDBRT2dmU3JXNS1BV1k1MkgySWRfeUlJNzdyYk9GVjF4ejhOTDRMamJ6NGlwejhScHUxWVVqeldOWjktN1dqdk1DT0pFVWlkRUpzUnZHeHRtTy1mV0VNNUlxdkpLcUdsRjNSaGhhRWF2Q1dRQkF4cm9ZN1lZWnRmWTlMZTdzTGt6Zw?oc=5"
+        },
+        {
+          "title": "[25] Peak Re AG faces earnings risks despite growth plans: S&P - Insurance Asia (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeUNxWk9ZaldsU09GdGRsOHltSzBfLWZNNW1oU3pvdUFKXy1GU1RYN2NnTU1SYk93X2ViTVVjVXk2RzhhUGZqdnF6a3FDV1dFeHBUTnFmUFBYYUttTmltS3NrcnpZT0NzUmlDZU9YLXJ1am5fUWZTUzl5TDY1VWtyWXEwSWh6bWgyRmVGbWp1NnhjbW9MOU92Ymw2eHc?oc=5"
+        },
+        {
+          "title": "[26] Redion secures New Zealand travel insurance licences - Insurance Asia (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0UtS0FMMXYzV0pKdEdEeWNtVDZGejBvV2ZjYjhoWER1cGhzWkJOdWxxY0VVY0tqZmtxTE5Ga05yUWs4aW5Ybk1fOEFxNGFySWVjTnBPNVU1V25pc3lFOU5TZWxzcGtHTTR2WFFDN0JndGN3cXJFTFlid3pkR2MtUjJsVGRBX1JmTGFfTVAzX3dRT01BVEZWdw?oc=5"
+        },
+        {
+          "title": "[27] Aon warns separate risk assessments leave Asian firms exposed - Insurance Asia (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0pVV09ka1dUd05ndTFxU09GczJBTU14d1ZrRXVaQ2pGT1hBX19lTnNjWVYzSG1JcDV5Z0JHMHJVZ0RUVFhhdTA0STFKN0hGRmxvQmRzcHRwQ2JmMzBydGZORkFYbGViMzBoc3VjZXVIaWFvbkdiTzJ4aV9xWGhDeGVFb1JONFNrX0IwVnhiWkdKQ0h0aG1YOC16azJYUU1WVEhaQg?oc=5"
+        },
+        {
+          "title": "[28] AIA Singapore names Lian Ji-Yee as international wealth CEO - Insurance Asia (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFpTbjBLRVJhcnRVMTluOVJjQV9NYktMOWpaRFljRlAwb0hxRzByUnhxYVY1TWxwcWxDQXJ5b0VseUlWS3I2UHF2SEhJalJyN3pmeFJJSjlTSlZWZ0ZEZ0FpWHJFTW51cWVidkVBNEpraDU0RWVhdUVkRTZCNTg5bHBZZDlYTTlDOVpzYkhfXzVwbWw2Sy1YbzY2a1VLQQ?oc=5"
+        },
+        {
+          "title": "★ [29] Bảo hiểm nhân thọ định hình thế hệ đại lý mới - Thời báo Tài chính Việt Nam (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcmo4X3NvWVFGWlIya3VYOFZQeUlkUWtQa2l4ZTJXVlktMGZvdjc2OS1ia3hVQ3lVOE9pT2YzR251Ui0zMFNkMTg3YnBpd1ZEME9zWDl4Mk5QejNKSWhEMFUtMTdudm1URHRnSmVSU29jWmlJUWpyM29acXB5TFhFblhCQVBGN0xLR0pWNkttNXhGLUt1VnVJdXB1elFLaG8?oc=5"
+        },
+        {
+          "title": "★ [30] Tôi phát hiện chồng vẫn đóng bảo hiểm nhân thọ cho vợ cũ - VnExpress (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONUJFa1AwcnZ4TlZlVDRhWHZMbkhfTHRZaGdibkVRMkdadnRacENodmNqOGhwTmRhZFlFbGVnMGdUbEpTbnNFa0tSaWc0RzNuRXJaYVpCdFdldmdpQk5tcWJKSHA2aV9BbXgyeTc1aWJxejZvUTcwaURBVGNVTzFiejBDNmplMVdEUGctZjh3TWxoNDRhVGc?oc=5"
+        },
+        {
+          "title": "[31] Bảo hiểm nhân thọ MB Life có Tân Phó Tổng giám đốc - VietnamFinance (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVg3OEVMWEM4UmdFWTRFeG1OLWhaTHo4WHhWRFl5emZzVGJzd21iX3FoeTl3QUEwM2N0d3N4ZkpkRkE3YWVjZFhrV1dDVmZPMzZlYnJTampaZ1hWLURKdlpBdUszS3J0VkgzQ29WQjdaeWFGbjV6a05fTERER09kaGM5ekJMRHZySnduNlpQWFNneUk?oc=5"
+        },
+        {
+          "title": "★ [32] Bảo hiểm phi nhân thọ tăng trưởng hơn 15%, toàn ngành chi trả 101.839 tỉ đồng quyền lợi - Báo Cần Thơ (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFRvWDctTUV3eGx2ZTdGV0JvX1ZqSDNTaExaX3NDLU04VjBHWVpmZExrNzBCV0dXeU44S0dISHJQRWNvWWFuVFhvZEkyejZPMHRaY0pWNG9aaHM0ajV6b2VYZ2d2bW9mZEZGZlNYOXBaMFRNTXZZVkt4STJCUlNHeXpkWWNEa01kUFRWSjhoWHZvWGd2NlJjRkJSdUlPZWRNUmF3eDdSUkdyb1dyQ2k2X0V2ZWNBQWR2NE1FSlhIaEk?oc=5"
+        },
+        {
+          "title": "★ [33] Bảo hiểm phi nhân thọ tăng trưởng hơn 15%, toàn ngành chi trả 101.839 tỉ đồng quyền lợi - Vietnam.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZzNMbWNkVk9pdnRyOVBCdkx6eVY3NUtNUXYxYjR3NGtBUi0xRWhhaWNTV1p2eFQ1M1RnRXZmSk0zT0tSdGU5TFZsdzItc0x6VDJOcnJ4alZBQ0l1OXE0bVQtU2NYMUtGY3lIR1JiZWRTQ2tGZ1dha2xhNEJKVUxlSldya0dJNDBtUEgtYWoySDdzTkhPTXVTZWVKSDhmalJlS2pYamw2VTYtbktFbHVTQw?oc=5"
+        },
+        {
+          "title": "★ [34] AIA cam kết tiếp tục đầu tư dài hạn tại Việt Nam - Tin nhanh chứng khoán (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOXzEtU0hYWEE5aWZROUVlMDJnYWQ1eEtDNGVvU2J5T0VyZkxVOHUyWlhMZkRQeUlwcDdNbUZzWVpIWnhzLXNyUGtMR1dZQzRaVFFMaV82dmZYN0tfVDBxTXo5bktsaWtyUmowYzdXOEtqcS0ySm11R2poTERHejhjeGpLcXRLX0lGbDVWbjZKWTBWX2UxbDR5c0tyYmVOekHSAZsBQVVfeXFMUDJteHBsUk9OTVNTNWhEZnA3UGR2TW1acjRoMTROZzVzTFFkT0E2QTRxTUtMQzF0Vm16U1VwdXdfcGRPeGR5YWFBc3dhbC1fTkVxU21jX2QySHJkY3JndU5GOXNuSFZ2VkpoRWVYbHJCRzdqNWl0NXdyb0JnQjcyRVJsb3NEM0hLTksyOVRFUnlwU0pHLVVRNzdEZVk?oc=5"
+        },
+        {
+          "title": "★ [35] Daiichi Life Việt Nam được vinh danh “Thương hiệu uy tín hàng đầu châu Á về trải nghiệm khách hàng” - Báo Điện tử An ninh Thủ đô (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNkozaVA3LUFLTE9WbXN5alc4LW9tMHRrS1hmZ3hVVEQxWEtGTld0d3NGV0c3clpkZ0daY1dybFRxLVBvcUFoUkx2aTJDUmpQVEMtRFBINFpSZW4wR3puVUlVWF9UQ0lVZS0xOTJicXFfcEg4Ymd0V3Z3UWJSd1AtVTMwUFhXSWVyS094aDRVVUNYZTQ1eV9yTVo5bXEwTW5PS2tBOGU3RHBJZzFvZFlKdEt5VjVkZXV0eF9WendTTE5PcHRXZHBWam9xOG40YnJNRnc?oc=5"
+        },
+        {
+          "title": "★ [36] Minister Ngo Van Tuan ontvangt de voorzitter van de AIA Group: Vietnam heeft veel mogelijkheden om de verzekeringsmarkt te ontwikkelen. - Vietnam.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0FZcEZZamhPQnRMMl95OXc3M2RRSjJraE5lSHUxbWs3RGFqNFYxVTVaclZkS042ZXdzcWVBRFZuQklkd0p2YmVvNDUxT1VfT3BVYVFSRm5oN25XNXBSdE8xSEgxM2h3OE0wY0ZfTW9rWlR6TFhPMXhmOVQwYVZIVFpvVk9kQVBZUHprbUZjUFRfd00yS2hJSHJZUktaMHh3Y3N0SFVZQW42MzAta1lvN3NXdV9wbHEzNmtEUnVnRGVzZHgybUFpZjFKUQ?oc=5"
+        },
+        {
+          "title": "[37] Family Bank Bancassurance: Bringing insurance closer to you - Daily Nation (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlFYN3ZRRXd4d0F0TmVaZ3Z4Tkx4MUM1NTZ6ang5VTBLT1RhU3NjZUlTTUN6TEx0RGdPUlhFYUhieEVrMUlKd2wwRjRWdnBHTndpY3BrLWRxRnowaEt6UWV4d1dOV1NEbXZaSkctM0I5bkdQOU0wMjRlcFhJdHNRVTA4NmpqQXlX?oc=5"
+        },
+        {
+          "title": "★ [38] Giữ niềm tin khách hàng - bước ngoặt sống còn của bảo hiểm nhân thọ - Báo Dân trí (2026-12-11)",
+          "uri": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOREtyMzNxVlpzZ3UzZnJ0NENPdHBWLWNhbmtpMHJ4SGpadkNrXzJEcmxWSm1iZFdVeFVhWlRESFZLY3N3d2hORjNPTjk4UWdCWTZOSjBuR0phYTEtN1loSjZhNm5ya1I1TW5kNFF1MEdpOHE4SEVMUWJnc3drLXFwM1h2SjhhNGhjNG1mY241blZjbXUtQWlKQmx3WFk4Wktwd3VkUnpsNk1FYnZScGdwcy1TdnJfYm5Dd3AwQw?oc=5"
+        },
+        {
+          "title": "★ [39] Bộ trưởng Ngô Văn Tuấn tiếp Đoàn công tác cấp cao Tập đoàn Bảo hiểm AIA - Thời báo Tài chính Việt Nam (2026-12-11)",
+          "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUlkVnpNX0tMUTZjUnVmdEZtcF8wUDBMN3l5M3VIWjYyYWN2V2QwVnhGZWRNdFNSQ0RpYXVBR2MwRTVVWFJjb3dlUi1kMS1pd19pazBBLXQwMlRFS3F1d0VJam9XNFZyZmJhZ1pyd1NiUTRXUzh3cUVsNmIxTFU1bkk1YkxMUVIyVmh6d2JWTXdIOEF2Y1pwT2JMeEkzU2sxMjFya05QMmFYNFI1cTdfSjZYcVRVZ0RD?oc=5"
+        },
+        {
+          "title": "[40] Sau 8 năm đồng hành, Bảo hiểm PVI và Asahi Life mở rộng hợp tác - Thanh Niên (2026-12-11)",
+          "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWYzX2JCcDRyRGhVdm91NXJuVkxELXVEbVhIZE1MOGRHWkJ4ZW9nbHlsVUw3ajRkTkdsOVFka0IxakZoWXp6UDZZWFQxSWZTM0s3c3hvT1IzQmk3dTNVOXhXNlBQeGUwUWQ1Uy1JcXFlUFRsS3Q3Vi00U3g0VlRqdXlTQ2ZySzVzcWJRc2VhNDByNjFIWXcwS0x5UUxabW1KZS1HTl9KN1RXZw?oc=5"
+        }
+      ],
+      "search_queries": [
+        "bảo hiểm nhân thọ",
+        "thị trường bảo hiểm",
+        "bancassurance",
+        "insurtech Asia",
+        "life insurance distribution"
+      ],
+      "n_items": 40
+    },
+    "growth": [
+      {
+        "query": "\"life insurance\" AND \"purchase intention\"",
+        "series": {
+          "2020": 10,
+          "2021": 5,
+          "2022": 5,
+          "2023": 4,
+          "2024": 12,
+          "2025": 15,
+          "2026": 16
+        },
+        "cagr": 0.08447177119769855,
+        "rel_cagr": 0.01904455777300229,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      },
+      {
+        "query": "insurtech",
+        "series": {
+          "2020": 143,
+          "2021": 89,
+          "2022": 93,
+          "2023": 141,
+          "2024": 171,
+          "2025": 273,
+          "2026": 332
+        },
+        "cagr": 0.1380604263098537,
+        "rel_cagr": 0.06940015835272528,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      },
+      {
+        "query": "\"insurance agent\" AND performance",
+        "series": {
+          "2020": 9,
+          "2021": 18,
+          "2022": 5,
+          "2023": 22,
+          "2024": 17,
+          "2025": 24,
+          "2026": 22
+        },
+        "cagr": 0.21672868378641152,
+        "rel_cagr": 0.143322285032367,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      }
+    ],
+    "top_cited": [
+      {
+        "title": "Determinants of Online Purchase Intention Toward Life Insurance in Malaysia: Moderating Role of Trust",
+        "year": 2023,
+        "cited_by": 24,
+        "doi": "https://doi.org/10.1177/22786821231189377",
+        "source": "Jindal Journal of Business Research",
+        "openalex": "https://openalex.org/W4386249735"
+      },
+      {
+        "title": "The Influence of Perceived Benefits, Financial Literacy, and Demographics on Health Insurance Purchase Intention by Gen Z Which is Mediated by Attitude",
+        "year": 2024,
+        "cited_by": 11,
+        "doi": "https://doi.org/10.57096/return.v3i9.276",
+        "source": "Return Study of Management Economic and Bussines",
+        "openalex": "https://openalex.org/W4402010854"
+      },
+      {
+        "title": "Exploring the Mediating Role of Risk Aversion in the Relationship between Personality Traits and Life Insurance Purchase Intention",
+        "year": 2025,
+        "cited_by": 7,
+        "doi": "https://doi.org/10.1504/ijbex.2025.146552",
+        "source": "International Journal of Business Excellence",
+        "openalex": "https://openalex.org/W4410511250"
+      },
+      {
+        "title": "Empowering Informed Life Insurance Decisions: The Impact of Financial Literacy on Framing Effects",
+        "year": 2024,
+        "cited_by": 7,
+        "doi": "https://doi.org/10.1080/15332969.2024.2415759",
+        "source": "Services Marketing Quarterly",
+        "openalex": "https://openalex.org/W4403747630"
+      },
+      {
+        "title": "IMPACT OF CONSUMER PERCEIVED BENEFIT AND RISK TOWARDS THE PURCHASE INTENTION OF LIFE INSURANCE PRODUCTS WITH CONSUMER PERCEIVED FEAR AS A MEDIATING VARIABLE ON BANK JATIM JEMBER BRANCH",
+        "year": 2024,
+        "cited_by": 6,
+        "doi": "https://doi.org/10.61552/jibi.2024.03.002",
+        "source": "Journal of Innovations in Business and Industry",
+        "openalex": "https://openalex.org/W4399765167"
+      }
+    ]
+  },
+  "management-hr": {
+    "gemini": {
+      "model": "gemini-3.8-flash",
+      "mode": "news_rss",
+      "text": "| # | Xu hướng | Tín hiệu | Một câu vì sao đáng chú ý |\n|---|---|---|---|\n| 1 | Doanh nghiệp đẩy mạnh chuẩn hóa kỹ năng AI trong đào tạo và phát triển nguồn nhân lực | ●●● Mạnh | AI không còn là thử nghiệm công nghệ mà trực tiếp tham gia vào cấu trúc đánh giá, đào tạo và tuyển dụng nội bộ [5][6][21]. |\n| 2 | Biến động cung - cầu lao động cuối năm 2026 và kỳ vọng bứt phá tuyển dụng đầu năm 2027 | ●●● Mạnh | Nhu cầu tuyển dụng tăng mạnh cục bộ tạo sức ép cạnh tranh giữ chân lao động bán hàng và dịch vụ [13][14][23][29]. |\n| 3 | Tái cấu trúc chuẩn năng lực và chuyên nghiệp hóa lực lượng đại lý bảo hiểm nhân thọ | ●●○ Trung bình | Ngành bảo hiểm tái định vị tiêu chuẩn nhân sự kênh đại lý nhằm đáp ứng các yêu cầu khắt khe của thị trường [36]. |\n| 4 | Tối ưu hóa phúc lợi và trải nghiệm nhân viên (EX) để giảm thiểu hiện tượng im lặng tổ chức | ●●○ Trung bình | Giữ chân nhân lực dựa trên trải nghiệm nhân viên và chính sách đãi ngộ thay vì chỉ dùng mệnh lệnh hành chính [4][8][33]. |\n| 5 | Tháo gỡ rào cản kỹ năng và ngoại ngữ cho lao động địa phương tại ĐBSCL | ●○○ Yếu | Nhu cầu chuẩn hóa kỹ năng hội nhập tại ĐBSCL gia tăng nhưng nguồn lực đào tạo tại chỗ còn đối mặt rào cản [40]. |\n\n---\n\n#### 1. Doanh nghiệp đẩy mạnh chuẩn hóa kỹ năng AI trong đào tạo và phát triển nguồn nhân lực · ●●● Mạnh\n- **Diễn biến:** Tạp chí KH&CN Việt Nam và Chungta ghi nhận FPT được trao 3 giải thưởng quốc tế nhờ ứng dụng AI phát triển nhân sự và nâng cấp kỹ năng AI cho đội ngũ vào ngày 14/12/2026 [5][6]. Tại Hà Nội, cơ quan quản lý công bố chương trình đào tạo kỹ năng AI vào ngày 13/12/2026 [21]. Song song, các diễn đàn quốc tế và trong nước thảo luận cách thức nhận diện nhân tài khi ứng viên dùng AI vào ngày 13–14/12/2026 [16][31].\n- **Bằng chứng định lượng:** FPT đạt 3 giải thưởng quốc tế ngành nhân sự (Tạp chí KH&CN Việt Nam và Chungta công bố ngày 14/12/2026) [5][6]; Hà Nội đặt mục tiêu đào tạo 1.000 nhân lực AI (Người Đưa Tin công bố ngày 13/12/2026) [21].\n- **Insight xã hội/khách hàng:** *(Diễn giải)* Đội ngũ bán hàng và nhân sự trẻ lo ngại bị tụt hậu trước làn sóng tự động hóa, dẫn đến tâm lý mong muốn tổ chức cung cấp các lộ trình học tập gắn liền với ứng dụng AI thực chiến hơn là các khóa đào tạo lý thuyết chung chung.\n- **Câu hỏi nghiên cứu tiềm năng:** Mức độ ứng dụng công cụ đào tạo AI cá nhân hóa (biến độc lập) tác động như thế nào đến năng suất khai thác hợp đồng mới của đại lý bảo hiểm (biến phụ thuộc)?\n- **Hàm ý kinh doanh:** Tích hợp công cụ AI hỗ trợ phân tích chân dung khách hàng và luyện tập tình huống tư vấn vào quy trình huấn luyện đại lý mới hàng tuần.\n\n---\n\n#### 2. Biến động cung - cầu lao động cuối năm 2026 và kỳ vọng bứt phá tuyển dụng đầu năm 2027 · ●●● Mạnh\n- **Diễn biến:** Tình trạng thiếu lao động cục bộ diễn ra ở các địa phương dịp cận Tết (ghi nhận ngày 13–14/12/2026 tại Phú Thọ và thị trường việc làm nói chung) [12][23][29]. Ngược lại, dự báo quý I/2027 ghi nhận triển vọng tuyển dụng của Việt Nam nằm trong nhóm dẫn đầu khu vực theo Báo Đại Đoàn Kết ngày 14/12/2026 [13].\n- **Bằng chứng định lượng:** Nhu cầu tuyển dụng tại Hà Nội trong tháng 12/2026 dự báo đạt 58.000 vị trí (Vietnam.vn công bố ngày 14/12/2026) [14].\n- **Insight xã hội/khách hàng:** *(Diễn giải)* Lao động có xu hướng dịch chuyển sang việc làm thời vụ để giải quyết bài toán tài chính ngắn hạn dịp Tết, tạo sự đứt gãy tạm thời trong các ngành yêu cầu cam kết dài hạn như tư vấn tài chính.\n- **Câu hỏi nghiên cứu tiềm năng:** Mức độ biến động của thị trường lao động thời vụ cuối năm (biến độc lập) tác động như thế nào đến tỷ lệ duy trì hoạt động của tư vấn viên mới vào nghề (biến phụ thuộc)?\n- **Hàm ý kinh doanh:** Thiết kế gói thưởng ngắn hạn gắn liền với chỉ tiêu hoạt động tuần trong tháng 12 để ngăn chặn tình trạng đại lý bỏ trống địa bàn.\n\n---\n\n#### 3. Tái cấu trúc chuẩn năng lực và chuyên nghiệp hóa lực lượng đại lý bảo hiểm nhân thọ · ●●○ Trung bình\n- **Diễn biến:** Thời báo Tài chính Việt Nam ngày 12/12/2026 nêu rõ định hướng tái định hình thế hệ đại lý mới của ngành bảo hiểm nhân thọ [36]. Cùng thời điểm, xu hướng học thuật hóa hoạt động quản trị bán hàng được ghi nhận khi trung tâm đào tạo chuyên môn về bán hàng và lãnh đạo được mở mới (theo hccommunityjournal.com ngày 13/12/2026) [32], song song với việc doanh nghiệp bưu chính nâng cấp quản trị con người cho lãnh đạo [1].\n- **Bằng chứng định lượng:** Chưa tìm thấy nguồn xác nhận số liệu cụ thể về quy mô thế hệ đại lý mới trong tiêu đề bài viết.\n- **Insight xã hội/khách hàng:** *(Diễn giải)* Khách hàng ngày càng e dè trước các tư vấn viên thiếu chuyên môn, buộc các nhà quản lý đội ngũ phải chuyển dịch từ tuyển dụng ồ ạt sang chọn lọc chất lượng và đào tạo chiều sâu.\n- **Câu hỏi nghiên cứu tiềm năng:** Tác động của năng lực lãnh đạo theo định hướng cố vấn (biến độc lập) đến tỷ lệ duy trì hợp đồng bảo hiểm năm thứ hai (biến phụ thuộc) tại thị trường Việt Nam là gì?\n- **Hàm ý kinh doanh:** Thiết lập tiêu chí tuyển dụng tư vấn viên tập trung vào năng lực tư vấn tài chính chuyên nghiệp thay vì dựa hoàn toàn vào quan hệ cá nhân có sẵn.\n\n---\n\n#### 4. Tối ưu hóa phúc lợi và trải nghiệm nhân viên (EX) để giảm thiểu hiện tượng im lặng tổ chức · ●●○ Trung bình\n- **Diễn biến:** VnExpress ngày 14/12/2026 nhấn mạnh các giải pháp phúc lợi trong chiến lược cạnh tranh nhân sự [4]. Tập đoàn Việt Úc được vinh danh tại giải thưởng HRM Asia Readers’ Choice Awards 2026 nhờ nỗ lực nâng cao trải nghiệm nhân viên (VTV.vn ngày 12/12/2026) [33]. Bên cạnh đó, 24HMoney ngày 14/12/2026 cảnh báo nguy cơ từ sự im lặng của nhân viên trong tổ chức [8].\n- **Bằng chứng định lượng:** Doanh nghiệp đạt giải thưởng tại HRM Asia Readers’ Choice Awards 2026 (VTV.vn công bố ngày 12/12/2026) [33]; chưa có số liệu định lượng về tỷ lệ biến động nhân sự liên quan đến phúc lợi.\n- **Insight xã hội/khách hàng:** *(Diễn giải)* Nhân viên có tâm lý thu mình, không muốn đóng góp ý kiến khi nhận thấy các kênh phản hồi thiếu an toàn tâm lý hoặc chính sách đãi ngộ không tương xứng với áp lực chỉ tiêu.\n- **Câu hỏi nghiên cứu tiềm năng:** Mức độ an toàn tâm lý trong tổ chức (biến độc lập) tác động như thế nào đến hành vi im lặng của nhân viên bán hàng (biến phụ thuộc)?\n- **Hàm ý kinh doanh:** Thiết lập cơ chế đối thoại định kỳ 1:1 bảo mật giữa quản lý kinh doanh và nhân sự tuyến đầu để giải tỏa rào cản tâm lý trước áp lực chỉ tiêu kinh doanh.\n\n---\n\n#### 5. Tháo gỡ rào cản kỹ năng và ngoại ngữ cho lao động địa phương tại ĐBSCL · ●○○ Yếu\n- **Diễn biến:** Báo Lao động ngày 12/12/2026 phản ánh nỗ lực gỡ rào cản ngoại ngữ cho lao động Cần Thơ khi tham gia thị trường việc làm quốc tế (cụ thể là thị trường Nhật Bản) [40].\n- **Bằng chứng định lượng:** Chưa tìm thấy nguồn xác nhận số liệu người lao động cần tháo gỡ rào cản trong tiêu đề bài viết.\n- **Insight xã hội/khách hàng:** *(Diễn giải)* Người lao động tại ĐBSCL có nhu cầu cải thiện thu nhập nhưng thường gặp bất lợi về kỹ năng mềm, tác phong công nghiệp và ngôn ngữ, cản trở khả năng tiếp cận các công việc có giá trị gia tăng cao.\n- **Câu hỏi nghiên cứu tiềm năng:** Khả năng đáp ứng kỹ năng giao tiếp chuẩn hóa (biến độc lập) ảnh hưởng thế nào đến thu nhập trung bình của đại lý bảo hiểm tại khu vực ĐBSCL (biến phụ thuộc)?\n- **Hàm ý kinh doanh:** Đơn giản hóa tài liệu bán hàng và xây dựng kịch bản tiếp cận khách hàng sử dụng ngôn ngữ mộc mạc, phù hợp với văn hóa giao tiếp bản địa vùng sông nước.\n\n---\n\n#### Tín hiệu yếu cần theo dõi\n- **Sự im lặng của nhân viên như một chỉ báo rủi ro nội bộ:** 24HMoney cảnh báo hành vi im lặng của nhân viên là tín hiệu cảnh báo suy giảm gắn kết và bất ổn vận hành, đòi hỏi lãnh đạo chú ý đến an toàn tâm lý thay vì chỉ nhìn vào chỉ số doanh số [8].\n- **Lao động môi giới bất động sản chuyển hướng sinh kế thời vụ:** Kenh14.vn phản ánh tình trạng môi giới bất động sản chật vật, phải làm thêm công việc chạy xe ôm, bán lịch Tết [37]. Đây là nguồn nhân lực có kỹ năng bán hàng sẵn có mà ngành bảo hiểm nhân thọ có thể tiếp cận tuyển dụng.\n- **Ứng dụng robot hình người trong tương tác vận hành:** DNP và ATOM ký biên bản ghi nhớ phát triển robot hình người tại Nhật Bản (Unite.AI ngày 14/12/2026) [11], báo hiệu bước chuyển đổi dài hạn từ tự động hóa phần mềm sang tự động hóa phần cứng trong dịch vụ khách hàng.",
+      "sources": [
+        {
+          "title": "★ [1] Bưu điện Việt Nam nâng tầm năng lực quản trị con người cho đội ngũ lãnh đạo - Vietnam Post (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2ZIS1ZNTV9ObkoxUkw5aVJEYzNfcVNuQnYtNEJKOWFmNnVvN3pBMHpKcmF3UlVHS0kyV2VIM2gwU2xlRWVudVJWbkdRTTdXTXVRU3AyMXZReXg3XzlPZ3RjVjZ2QXVGNm1qOWcyTmhFdHF0WjNPUVBuTFc0dEFmWXdLaUtYbkZkNlU1UjFmVHRVMk9rS1hVbF91ZnJRYlNGU3ZtelZfSExPNHpILXhrZXYzemQ?oc=5"
+        },
+        {
+          "title": "[2] Nghị quyết 23: Đổi mới quản trị nhân lực để khơi thông nguồn lực trí thức - Vietnam.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFEwRWVxZnFxSnBJcGYyTUNoVTRnWHN2WU5oSlc2dnRmUFVHUlVoNXl0aXZ0ekMxNU5Gd3dNc0gzTHRuSElQQW8yOEFpNVliWk1mdTB4M1prRmZncktWNjk0TGdPMnZwMWVkd1JIRFY4VTRjV0txNHZ2enhjQmhHRFNGSjVFMGZiYlFwX3BFa3RZZERfZm5xTk14SQ?oc=5"
+        },
+        {
+          "title": "[3] Tăng cường quản trị nhân lực công trên nền tảng dữ liệu số - Tạp chí Doanh nghiệp & Kinh tế xanh (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGtyOFgtTTZ6OWk5ckkzZ3kwYXlIREduRDBxLTJJYktHc19MNW0xdWkwZVZJNjV5dHF4Xy1yMzNDenc2QW84Ry1VakRFMVlQdmp0a0FoYWZZemdHVXI3MFBTdml5aDF6VmlvcFhGSFdFemtDYWxINFRzNXJfaGFNaFpOVWl6VlZ4bzlEbm80aEtmM2piV1M3eERFd1h2VEhwcWRVckNn?oc=5"
+        },
+        {
+          "title": "★ [4] Giải pháp phúc lợi trong chiến lược cạnh tranh nhân sự của doanh nghiệp - VnExpress (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMng5dVdyUkN3WUd3SnVuOFdVODR1bWJsUGZodzRSenJKTjUzMHFnR3p6Ml9xZ1VNNE9sV05nc1VYdnJEV3k3WU51bTVoc2R6T1hheG1zYmR1WGRjejFZeEpaVE5CajRXaXUyMWZCdktGMUwwX05zSWFGR181TXRsZW9pcE41dWxmajFqRy11a1FHMHp0ajI4REU5T09fMVV3QkRMRGRwUkdsUQ?oc=5"
+        },
+        {
+          "title": "★ [5] FPT giành ba giải thưởng quốc tế nhờ ứng dụng AI phát triển nguồn nhân lực - Tạp chí KH&CN Việt Nam (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcUtsc05waGtOODJ4dVI2NWpOVDd0WXN6am1zSHlFbHI4MkhNdFRucUtEWFRzRGo5OURDTUpER2F3NXpJYXQtZ05NQlk3SzdvYnloZU9BTC1GTkRMLVpRY3NHYkhDbE5zQ2w3ZE1BcS16NFRtNDdQOWJaRGJ0aHVXTW1vdjdkdVVrWnNJMVpKNTFNTW5mMXZubmhWWXk2RWVCbXBUVQ?oc=5"
+        },
+        {
+          "title": "★ [6] Nâng cấp kỹ năng AI cho đội ngũ, FPT giành 3 giải thưởng danh giá ngành nhân sự toàn cầu - Chungta (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVFxVjN2Y3gxMUlQSFhVa0k5WDlwdTM3UEpiT0o3d1d6SGd4VG1EdnRyUFhUdlo2dXJPTUZsRzVyMkY4bGdDSnNya2ZJeWg3YVlHUGNYdFh0OE1Kc3k5RElncEVQdDZyTGtNZUZmU1VtUjNDaUN3RFF2TzVWb29KTkFnZGN5M2lBNUNKMGZhakRZR3dNRnU4QXQ3UGp6VmNPR280dENqYlQtTWw2OXNFaTdIbTdJS0VYWjdpRkUtMWhQd1VpSVNwemln?oc=5"
+        },
+        {
+          "title": "[7] Chuẩn hóa dữ liệu vị trí việc làm, nền tảng đổi mới phương thức trả lương - Laodong.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUVpdzlITzJTNGloOUdHanNZS1NMQ2M1UTN2VG1xSWwwS2kxeXNzMWpNOXpCQ0lhM00wQjhFMU81em9kMEo4cS0wemI2ZF9TN0JmYkYwRXVGQjNiZkIyTkZKY0xfVDRaNU5uNkozbTJoXzhhbUxCNXlwNjhUR3BybExJc1BOcW94Q3h0akNWb00wWDlodExwcjZXcGg5ekx4UTZDX0RFUWJ0UWplbTkzWg?oc=5"
+        },
+        {
+          "title": "★ [8] ⚠️ SỰ IM LẶNG CỦA NHÂN VIÊN CÓ THỂ LÀ TÍN HIỆU CẢNH BÁO CỦA TỔ CHỨC - 24HMoney (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS2dFTjBmN0k1TlRqSXFXQW8xTzByNmVWTGtjRlM1cjhQRFhQZkpOQmxYMUhoWG5hMEE5b0xXcG53VThSWVRFNnBIR2h2VEFtS19ERWlkbll2alV3R1RBVWhFU2NiaEJ5UjRMUzhzSlBaUzU1RVlFbTFQTHp6OUtCSjdTMi05a0VkekRWZWJXRjZYVUNlYVlXTlZoZDZfNmRyejNQQl9OXy1QbUp1QWlmZjJSQW1PYjlPOFpmdVNKbnppaDU1OWVoWllESVBMWkJRdG1UMjZha3lSQURwUFYtX3BGZ0RHWENKWmwwWTBwSQ?oc=5"
+        },
+        {
+          "title": "[9] Doanh nhân Trần Quang Châu: Xây dựng thương hiệu công nghệ Việt từ nền tảng tri thức và thực tiễn quản trị - Thuonghieucongluan.com.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR28xV3hlaVpaX2FNY2c5Rzd2d29VVGx1WXFPa3RDYWhTM0doNXJzVXdYQWs1MGl2SWxrWncwdjE0Sk5OQWRTSG84UVVzcFYyVDZkYk54X1gyMVotX2lzUXo2T2dVRWUyOUR6a2szblJYX1ZpZ1hiU1FVUXZPc0tLbjJIMGM4N2lvVktNQ1dNc3AweVNESWpGYm5RQXVaeGs1cUNyTE54TWcyUzFZRjk4NzEwdms2NzlETmRqWExicTItakhqODVEcGY3Wk5IajRUNWJLSnBRNlpDSmNVWDN1alpWSERLc0k?oc=5"
+        },
+        {
+          "title": "[10] After You sắp mở cửa hàng tại Việt Nam vào đầu năm 2027 - CafeF (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWNXQURncjVzYzFkYnpoMG52LWkxRkx3ZXFEdnZGNXVaU19IcDFaemV5Q0h3UnR0SHlsV01BWnBuSG1DZDY2bVN2d19mb2FoYnIwaF9WQkUxaF9wX2RYQVNpNmx6R0pkSm40X0ZzODhrM0tZRkk5ODRfbk5sbi1BYWYyUzl6TENxWDN3bDJSZGpEN2kycDV3SHBn?oc=5"
+        },
+        {
+          "title": "★ [11] DNP và ATOM ký biên bản ghi nhớ phát triển robot hình người Nhật Bản - Unite.AI (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbzlmXzJwemlvUldGQUMtUE4zZGl6cHIzZG5rZGRQeHlQQld1QkNpQldnX0Z5c2hIUks2eDFBU19VNWRvVzdha0k3QkxCcWxYQnktWWdEUWZoV1E0WXdleWhoMTRrVnJUTTR3MTJ5NUwzYzl3UmZMRHpLSUNYODM1QVcxUkRpVkVIQ2dmLXByWQ?oc=5"
+        },
+        {
+          "title": "★ [12] Thị Trường Việc Làm Thời Vụ Cuối Năm: Cơ Hội & Thách Thức - VnBusiness (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtZzZ3dzhyM1NBdXJjRFdWQTRBUVlUUElEWjFHMWVVZTM0RUxlS01jMUF6eERSWXF3WHFjWWdfN0NpODl2RWxHZ3dCdnRZcVhoNkZQX3pSMFR5VW5VaHVwVzFBRW5Gd2R4OXhDSmwwWWE0aFEwZWVFejAzbko?oc=5"
+        },
+        {
+          "title": "★ [13] Việt Nam thuộc nhóm dẫn đầu về triển vọng tuyển dụng nhân lực quý I/2027 - Báo Đại Đoàn Kết (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZVZhMU1QajMtLVpadmNNWUYwX2pLeHFGa2haaUdSMEJHN2oxMGNtb0xWajYtSjdDazZ3bk5WelJFcFNtSU1ZZkFJUFRIekozNkE5N3NIV2w3Z2VEdkpTcnJ5aXYxQmIycUZGLXJHZjlSVWpQVXU5d25Wbm04RVFYcnNMaEQ5eWZXSGxtTzA3Y3h4N0RtS3oycVVzYnJvSkQ2?oc=5"
+        },
+        {
+          "title": "★ [14] Tháng 12, nhu cầu tuyển dụng tại Hà Nội dự báo lên tới 58.000 vị trí - Vietnam.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOVVZZng5dDRJT044R19USDJDX1BkLTYyczU3aF9BRXhySTA3VUI3Ykx4T1F3dkF5Wlh4VGFMWVA3MDZka1h5MWV4SnptRm9qTS1PNU1iSk1ONUdfd0dOR0lmZ1ZneTBEaTduSW8xWEtCejMzWDdYU3kwcy1JVk5uVm5sRnBCS3NxTVRXZDlXcTlsM3Nm?oc=5"
+        },
+        {
+          "title": "[15] Trí tuệ nhân tạo thay đổi thị trường việc làm: Người trẻ cần chuẩn bị gì? - Vietnam.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2Npc2pSQXYtcEI4c29UT2JCb0hfWkV3dUFTZ3BkMWNEM0ZxdHFwQWdDSXc1eHkxeU1DcWs3VDNwY242V1MtSDRaN19NNWVYQTgzcnJ1YUpVLUg1b05aOWtRcDRZdnV3S20taXo1ZlhrRmxzRG5wNGg3bmtIX3JyaF9vUnRDMzJsc0cyV3JYRUlfY2R2dFM4UnFn?oc=5"
+        },
+        {
+          "title": "★ [16] HR conference delves into discussions about AI, future employment - China Daily (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uUTFGVVptUUN2RmZVU0RfQkZpcU1Rd0VYWUpGZGd3Nmw2cWIwa3ZxUFZKYWp5LWpVTFd6RU8yM1F1bVZianlaWERTZER2d3lTYklvcnBySDlXdThNXy1pVmo3X2x1Nk1JQW9ndjJpY2F3MlFJLXhvc0JzX3FNdw?oc=5"
+        },
+        {
+          "title": "[17] Thông báo số 626/TB-VPCP: Chỉ đạo mới nhất về vị trí việc làm, sắp xếp đơn vị sự nghiệp, quản lý biên chế... - xaydungchinhsach.chinhphu.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNck5JS1lnRS1uZW03UkwwekluZUtRTWlWams4TWswNVlMZmtrSTFlZ0l5U1M4T2VpcDRzNmFlSDhsdHpaOXFRYmM0cFo4T2owcGptdGp0N0FKT25UTzMyR19mQXpBVDFPZWtLWjVUYlVZMHpLaFd6SUpIcWNaV3FXMldqY0tZdFlNc1ZXbWJualYxbG0xdWw4TUJoMUpqSDBsRFBQZjRNVEs1NmFCaVUwUjRvX1hnanlkSC1sdzJHNjJPd3RnRWwtU20tRUkwUmYwSHBZ?oc=5"
+        },
+        {
+          "title": "[18] Khẩn trương hoàn thành sắp xếp đơn vị sự nghiệp giáo dục, y tế; sửa quy định về vị trí việc làm, cán bộ, công chức... - xaydungchinhsach.chinhphu.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMnBpMWl1S3o4bm5yWXhWUE9vOXVjQ2F1MFRuSXg1SXBlRHA2R0xIdzhCdUtnblp2N1VWWUs2SEt5S2pleFBMTFNyMXNETHdHVWM4cEJtY1dMR21TNERMZVB4OVB3Wllqbm5qWlFuNTl5TUFkWW5OWG5kNEkza3UyRTA3Y0dXaXU3TWxMWWNZT05jWVV2SllqZUVyalVxZGxxNFFoQ3dPMUcyVjcxUERZdFEzdXRFT2ZyamlVZ2FQVXZCd3RvREFtbFVwTEFtbkkyMFdpZ0VzUktqdTJjTTlXVDFFOFVYbVpPd1liV1Z5MGlVNUNXb2pDaExZcjNWZ1lUcjZUbjR2bHdLREhGZmwzUlF2cURITWs?oc=5"
+        },
+        {
+          "title": "[19] Chuỗi món tráng miệng Thái Lan After You mở cửa hàng đầu tiên tại TP.HCM vào tháng 1/2027 - Báo Pháp Luật Việt Nam (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXp5eXdodDFYQVV6TVFIV2o2U3JtNTdwUUx1N3hMT1h3QU9RWWdwY2tzZGlrS1FEQ1N0SFdIaVZQaVdna2x5cmx3NFNWc25xWFFqSXMyR1F6NEU0NjEwLXkwRDhJMnFDOEd6TzVZX2llQkZ3NW5Bcm04Wi1Sb1F6RXFkdzF2UXhncjkyR0dHdjM3Zk5uYVAtUW5nUWtaWUdSRVVsV2NHRWctb0xpck9LejU5c2g0dHBZQ0Y4Z2duNWhDdDZLVGc?oc=5"
+        },
+        {
+          "title": "[20] Chuỗi bánh ngọt và cà phê nổi tiếng Thái Lan sắp về Việt Nam - VnExpress (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDUydEJpQTlBeGtZc29CQU9CajJ4TE5VcFNKVk5MbTUyUVVZeTFHdWJPaDZvQzRlMGZZNnVXWUdjS1NyWmtFOWFGUlFkaXQ1R3ZMLTE3QlJfUnM4elE5T0FpZzhaazFhbWdWemgycmJlZ1FLQ0c5YnEwVF9ad2dSdVFrLTg5RXRqa0FPYi0yUHFTc1JXWldyeTFyMA?oc=5"
+        },
+        {
+          "title": "★ [21] Hà Nội đặt mục tiêu đào tạo 1.000 nhân lực AI - Người Đưa Tin (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWZBYmcyb2ZQc09MZjgxanVrc05rTUhUdnBLVGpySDlXMklkWmV0VHNXTGZMenNrZlZnNjhLSVF6b3c0eTNPdEt6ZGRUQVZHcENmNjE2dXVnazRQanlvdzFQSGZvQUlRVFh0aVVzbzRnMWNOSUVtal83dGxpNFFnX1dMcUdCY19ZeVNJSEZTZFJiYlpWcXlhNzl3?oc=5"
+        },
+        {
+          "title": "[22] Cung cấp thông tin thị trường lao động giúp người dân tiếp cận cơ hội việc làm ở nước ngoài an toàn - chinhsachcuocsong.vnanet.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSXhLVmhmX0FCU3QzMGMzQnhUVVJKdG5hR3ZkaDdJeXRVaTQweHZIVm9YZk1TbmE4MXJNd2paYnJDbWdHbEF0UXVtWjZnUlhXSWpKaHFRZUw4b0IxSnVNbjRlMnlTdG1Nemh0WDVXaEhGa1dDb1lYYms5UmhTUHNNM3NXNTJwc05sSDdUT1hSWjJvTHBNVEZsRlprNjJRSlkwb1BJMTBQemw4QWJCUnhQY1NBNnZ5aC1fLUh6Q19rMlRsREZOb05hWUt2bkoyaGVLRE1WUExHVk5yRXg3QUFBSA?oc=5"
+        },
+        {
+          "title": "★ [23] “Khát” lao động dịp cuối năm - Báo Phú Thọ (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NTklDN2xMZFRGRFJfRUNCcUc0amNtRGh3N0pud3RicDM1dUR2V3RiZUJJeXBhVmR3cUREbkJZbkQ1UDVwS0VNMUd6S1dySWZ2LTZWNkFFSC1PMFpESDhzREVLU3R3VEcyeVE?oc=5"
+        },
+        {
+          "title": "[24] Thị trường lao động đang cần nguồn nhân lực nào? - Báo Dân Việt (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMTQ2dk5hcnRpZXJWUDRQem1PWXZudEJUS21xTUJMS214ZXlVM3JqeW9LRElGbkFSQ3RzbHJXcTJrZU9hWTBDT0NaY0oyU1pwb1lOTXljTHAtdWZCYldpZXdkUXZianZVMWljelpJR1JVcExhUlZVOXZ5X2pXNjNybVlDNU5MMGpIajRLVXhjMEJPMWZYeFE?oc=5"
+        },
+        {
+          "title": "[25] AI thay đổi thị trường việc làm: Sinh viên cần chuẩn bị gì để không bị bỏ lại? - Sinh viên Việt Nam (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3l1dEx6ZDlsTEhFNExaM1MxNTJvYVN1MnNQODZwM2N0R1JMa2xZUmVRd0FLbi1MNnRKWjVnenN4R1ItdUY0ZG5OdFZ3eXZKQmVQYV9DdjBXdGlVOW1QaG1hYVh2d2piS1NFWUVkVGMtaXhibmktLUEtbzZDd2gxQTdfbzBWb2ZkMzR2RkE3WXRIWTJIengybUhPZlJ0bFRFaFdGbDlfU1czNVdzVXZLYjc5YnRLUTZydEE?oc=5"
+        },
+        {
+          "title": "[26] TPHCM: Mỗi năm có gần 3000 sinh viên ngành luật gia nhập thị trường lao động - Báo Đại Đoàn Kết (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeG9ZZ2t1Q2ppS1FrTFNHZHQxbUl0VVZVQXQtREloWFl3RTJ4Mm5TVnlWbFVjdWIzYkN0OEc5U0RabFFQal9kdVJhNG0tVEh4VzNSanNVWXEzdG5peFk1aW1wQmlYWUZJemZ1ck5QXzZoRTdIU2dvU3BMTEhUSnUwOU9ET3dZMXEzb3J4eUp6cFRVSHktRzFweTZIellFNWFmNUVVcA?oc=5"
+        },
+        {
+          "title": "[27] 5 nhóm giải pháp trọng tâm kết nối việc làm cho lao động trẻ tại Hà Nội - Vietnam.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxOODZRdHVZdnJRV0d0UlQyZzNOcTNyb2ZWd2V1UDhIbE9GN1FZWkl5blNCcDJkTzNvd3FmNnVuWjRFRkxIYlIwdl9PTHc4bEVodjFEc2lIX09VWG9ZVVVES1YzeWlodXJ0d1lfT1JvYWF0bGRhWWlIb2Y4dEJ0d2NEeTVvUUI3MzRDVkpBUDREMWViWDltMzJyY3FWaTBvZw?oc=5"
+        },
+        {
+          "title": "[28] Quy chế kinh tế thị trường của Việt Nam trong quan hệ thương mại với Hoa Kỳ: Rào cản và định hướng hoàn thiện thể chế - Tạp Chí Đông Nam Á (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOGxudmlRdWc1REpHaE93Ry02bkFXbHl4eUFxajRaY1VwX0JBa1lUZ1o0S1ZZQnZVUWo2M2tQUWY4RkZVa0I5ZC15OVFteVdfRDJwWE13Sm1seUljOGpOZVYxemk3cW91ekpVeERTc3pEUl9KcUROcWJ6NVZ4NllsOHRPQ05kakZzdG1mbEloNDhqSEVYSHM1OHpWczZac0VndkZCX254b3dkMEhDTDFKcTVXTUhLbWt3aXprbU1VaEdXLUxlSGRKa2RuSHJsd2hMRDFkdklHTEU0dnc?oc=5"
+        },
+        {
+          "title": "★ [29] “Khát” lao động dịp cuối năm - Vietnam.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zZFZQcXNPaGJiYUY0YWxienowcjZRT2hhVzZ4VU05cERkODhzN0VwU2Z6NEpTVjdCeDZTOThrblI0RXY5VmxBNHBDZHZCczJJUE5aTWtObThyQUlrWmc?oc=5"
+        },
+        {
+          "title": "[30] AI thay đổi thị trường việc làm: Sinh viên cần chuẩn bị gì để không bị bỏ lại? - Vietnam.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFNacldaRktDenVTeFRHa3pLRTVWUjdkWUlScHFOLTZqZ215YVVFYXFJM2p0SXdSaXVmdzNrWFkySGN3bXVSZzNGZks2cDM2cHBIaE1zRTZBcDBtNDdwV1hzMTg3S0R3dkNsbGdzcVZzUVB1N0FJS2s5emlJMzZoYmRxMzV2dVRKNE5UdmtreUZ6UG5Fd01yN1Qwei1zWURD?oc=5"
+        },
+        {
+          "title": "★ [31] When everyone uses AI, how do companies identify real talent? - CTech (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4Qi14dlVSTVpOVUVvbE0yUFhNVXI5Z1dkNUxSSXRuVVVHcUI2S2RHellrTHZwY1lOS2lPcjBfaExlc2h2cVBZV3N1MTZaY0dNSnBoRkhSSWFiRERmRUZBYTRhaGRTYXM?oc=5"
+        },
+        {
+          "title": "★ [32] SU opens Center for Professional Selling & Leadership - hccommunityjournal.com (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1FQc0lmM0U4dG5Cdnd3cjMxdF9YSWcyUnFfRVltWDlyd0dMeW5wNDZkdGQzWXdOT3EyWm9pOGFka2NKd2V3WTJpU0g5VVRuZTZqZFpvd1Ixdk5vc3pDMjhKMU1Td1VaWDFWN3dEQUdGRmYxRWZ4cEdST3I0cXFTY3FaQjdzMmZKUU5tS3g3dEJQV2s?oc=5"
+        },
+        {
+          "title": "★ [33] Nỗ lực nâng cao trải nghiệm nhân viên, Tập đoàn Việt Úc được vinh danh tại HRM Asia Readers’ Choice Awards 2026 - VTV.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMDJldktPam95YllBSWxIV2lwMk5jcUFRYTNxM3l2R0NLNjI3bnBSemlOMVVleC1vaEppTWJIS182RGptSzN2SDNRaHRZZHFYRDFBU0ZhSW5leTRjMTdlNkx4VUNhdmhkazBwOTJKTm55LUxfeFpzbmJtOElRZHR1TU15YjNDM1VTU0RBZVVvYWRoVmFieGpwVVdSbVI3dmhQcm94ZFJvbENTRW50OUd5T1JxWjhnWURoZ2VfZ3RDLVNpRVVMVVBXcmdMSWtJckZpTklIV3BQZDRKakpyWk5STA?oc=5"
+        },
+        {
+          "title": "[34] 'Đồng Nai cần chuẩn bị nhân sự điều hành khu kinh tế Long Thành' - VnExpress (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY0l0Yktya0ktSGdwTnVKXzRDLTJLdjRocVdaQXZFWVlPMVNQSkU5YWd0ak5PNzhJWkctaFgxVWNnRVM3N21lNUh1T005b0dueXl4dHdTdmpJU0l3ZktlcjlLdzBuVXdyWTAzSWhuOEx0Tm1ZaWtqNndZWXV3NjgxOHo4c2R0RXNGWmRldGN6c09KNGxxLWRtVkhqNW5HQQ?oc=5"
+        },
+        {
+          "title": "[35] Quảng Trị tìm ‘lời giải bài toán’ nhân lực cho những dự án tỷ USD - Vietnam.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVhvMXpwOFpkc0JsdGs3bzdiRGlhTFByOFFFR2t3UHFXa05PM2toaWlxM21rYURINktjZG1aT3F1d2t1eWtDa0p0anY3R0lKUG1vUlRKSTVTRF83S21PS2VPM1BEWnh5a1E3aENHS0hIRDZ6T0VxWHJ1ZllCRFZUU3pkMGoyTU9POV9EbDFrYw?oc=5"
+        },
+        {
+          "title": "★ [36] Bảo hiểm nhân thọ định hình thế hệ đại lý mới - Thời báo Tài chính Việt Nam (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcmo4X3NvWVFGWlIya3VYOFZQeUlkUWtQa2l4ZTJXVlktMGZvdjc2OS1ia3hVQ3lVOE9pT2YzR251Ui0zMFNkMTg3YnBpd1ZEME9zWDl4Mk5QejNKSWhEMFUtMTdudm1URHRnSmVSU29jWmlJUWpyM29acXB5TFhFblhCQVBGN0xLR0pWNkttNXhGLUt1VnVJdXB1elFLaG8?oc=5"
+        },
+        {
+          "title": "★ [37] Môi giới bất động sản chật vật, phải chạy thêm xe ôm, đi bán lịch Tết - Kenh14.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTmF5elFhR0d4SWN1Y2NZNGtRR0tCcDdjc1V4QlVQdjdadU9LR0hXby1lYVdOMEhHMWFpZ0dnYjJOWFkwcGxOMEs1dW5mUlp1TVphMXg3Q2dVOHRmblRJTEp4cFN1RV8xWUQ0VVVUcEFuN3Y4ckQwd0ZCU1BUQjU0eHVLY0p4akI2OE1lVzg5TklDMTNZaEVUU201RGZzZGZoTXAyNzJ6N24waDdZ?oc=5"
+        },
+        {
+          "title": "[38] Đào tạo, tập huấn khai thác, sử dụng học liệu số - Vietnam.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMWUhKSkJfbEtNQW5QUHQ5WE9UNEwzaThqRUgzLWx4cWZqaUotR19tMlBNbEUtMUJ2OWlDa3dLZFBHN01kQ0hsV2gtZVM2UkRDd3JtNGV0Y2JVd0xmQlpod1hNaWhpaXpIQmZlb1R3ck5aaVV6QkVRVg?oc=5"
+        },
+        {
+          "title": "[39] Số hóa tri thức địa ốc: Khi lãnh đạo kỳ cựu \"mở khóa\" rủi ro cho người mua nhà - Cộng đồng Kinh doanh Việt Nam (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNmNoYTVYOUFEM2lxM2I1LWN6ckRRUkxKRzRfX1lWR1R6bjlJQTVUdUpSWDY1QVFmYnhScjBwMEtGTl81NnJEeGhzN0pYZ0h0c2EzQVFDaFBQbnRvM3hadGxfTWlRWWZ6Uk80T1JoUE9ZSGw3c19IVUdhYm5kTWJodW9lbUVEMjhwUmhqSVlybmZIS09oa0hqeU4xWDVZcXMxZjZSUG4ySU5RbTM2WUxjdmQ4TUtwN0ZnaF9pU1J3?oc=5"
+        },
+        {
+          "title": "★ [40] Gỡ rào cản ngoại ngữ cho lao động Cần Thơ sang Nhật làm việc - Laodong.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYkliNm9zTldnUk9veFd1RVEtaHFQVlpxSGFoejFFakJCc2NSUXpNSkFlbWtCTElIN0FSSm9HelBHbE90cmVzemJVQUhrWE9WaV9ib2lIc2ZBenFzTl9wQWNqUldYbjhIbmhqRzFTWGZTamlheEFvdUdBM0FDTm54T2RJSElLM2FaS1ktck40UFNlOVRIa1lfeWhNTzdRUQ?oc=5"
+        }
+      ],
+      "search_queries": [
+        "quản trị nhân sự",
+        "đào tạo đội ngũ bán hàng",
+        "thị trường lao động Việt Nam",
+        "AI in HR",
+        "sales leadership"
+      ],
+      "n_items": 40
+    },
+    "growth": [
+      {
+        "query": "\"sales force management\" OR \"salesperson performance\"",
+        "series": {
+          "2020": 53,
+          "2021": 37,
+          "2022": 36,
+          "2023": 39,
+          "2024": 36,
+          "2025": 47,
+          "2026": 44
+        },
+        "cagr": -0.023742467753284924,
+        "rel_cagr": -0.08264101321678774,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      },
+      {
+        "query": "\"artificial intelligence\" AND \"human resource management\"",
+        "series": {
+          "2020": 78,
+          "2021": 141,
+          "2022": 129,
+          "2023": 361,
+          "2024": 777,
+          "2025": 1470,
+          "2026": 2392
+        },
+        "cagr": 0.7990554382053652,
+        "rel_cagr": 0.6905167124916232,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      },
+      {
+        "query": "\"employee retention\" AND sales",
+        "series": {
+          "2020": 11,
+          "2021": 9,
+          "2022": 5,
+          "2023": 6,
+          "2024": 8,
+          "2025": 20,
+          "2026": 29
+        },
+        "cagr": 0.12700920209792543,
+        "rel_cagr": 0.05901566500859956,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      }
+    ],
+    "top_cited": [
+      {
+        "title": "A desire for success: Exploring the roles of personal and job resources in determining the outcomes of salesperson social media use",
+        "year": 2023,
+        "cited_by": 41,
+        "doi": "https://doi.org/10.1016/j.indmarman.2023.06.005",
+        "source": "Industrial Marketing Management",
+        "openalex": "https://openalex.org/W4381429929"
+      },
+      {
+        "title": "Alleviating the negative effects of salesperson depression on performance during a crisis: Examining the role of job resources",
+        "year": 2023,
+        "cited_by": 37,
+        "doi": "https://doi.org/10.1016/j.indmarman.2023.02.009",
+        "source": "Industrial Marketing Management",
+        "openalex": "https://openalex.org/W4365816771"
+      },
+      {
+        "title": "How social media use enhances salesperson performance",
+        "year": 2023,
+        "cited_by": 32,
+        "doi": "https://doi.org/10.1108/jbim-02-2022-0082",
+        "source": "Journal of Business and Industrial Marketing",
+        "openalex": "https://openalex.org/W4320475210"
+      },
+      {
+        "title": "How Ethical Leadership and Ethical Self-Leadership Enhance the Effects of Idiosyncratic Deals on Salesperson Work Engagement and Performance",
+        "year": 2024,
+        "cited_by": 23,
+        "doi": "https://doi.org/10.1007/s10551-024-05717-9",
+        "source": "Journal of Business Ethics",
+        "openalex": "https://openalex.org/W4398144507"
+      },
+      {
+        "title": "Do sales control systems affect service–sales ambidexterity and salesperson performance? A job demands–resources perspective",
+        "year": 2023,
+        "cited_by": 23,
+        "doi": "https://doi.org/10.1016/j.jretconser.2023.103640",
+        "source": "Journal of Retailing and Consumer Services",
+        "openalex": "https://openalex.org/W4388742200"
+      }
+    ]
+  },
+  "tech-business-fashion": {
+    "gemini": {
+      "model": "gemini-3.8-flash",
+      "mode": "news_rss",
+      "text": "| # | Xu hướng | Tín hiệu | Một câu vì sao đáng chú ý |\n|---|---|---|---|\n| 1 | Làn sóng Agentic AI và yêu cầu quản trị AI tự chủ | ●●○ Trung bình | Doanh nghiệp toàn cầu chuyển từ AI tạo sinh đơn lẻ sang hệ thống tác tử tự vận hành có kết nối số điện thoại định danh [16][25][35]. |\n| 2 | Tiêu dùng xanh gắn liền áp lực minh bạch, chống tiếp thị xanh sai lệch | ●●○ Trung bình | Người tiêu dùng gia tăng nhu cầu sản phẩm sinh thái nhưng cơ quan chức năng cảnh báo tình trạng gắn mác bảo vệ môi trường thiếu cơ sở [19][26][37]. |\n| 3 | Tiêu dùng thông minh, thực tế hóa chi phí thay vì chạy đua hàng hiệu | ●●○ Trung bình | Người mua ưu tiên công năng sử dụng và mức giá hợp lý trong bối cảnh tái cơ cấu ngân sách cá nhân cuối năm [1][18][31]. |\n| 4 | Trải nghiệm tiêu dùng lễ hội định hướng bởi cảm xúc và xu hướng mới | ●●○ Trung bình | Mùa mua sắm cuối năm chuyển hướng mạnh sang yếu tố cảm xúc và các biến thể trào lưu mới như Giáng sinh Hồng [12][24][29]. |\n| 5 | Định vị sự nghiệp và trách nhiệm cộng đồng của thế hệ Gen Z | ●●○ Trung bình | Nhóm lao động trẻ vừa nỗ lực tìm kiếm bước tiến nghề nghiệp vừa gia tăng gắn kết với các hoạt động thiện nguyện xã hội [6][7][8][20]. |\n\n#### 1. Làn sóng Agentic AI và yêu cầu quản trị AI tự chủ · ●●○ Trung bình\n- Diễn biến: The Accountant (14/12/2026) ghi nhận doanh nghiệp Trung Quốc dẫn đầu khảo sát về ứng dụng AI tác tử (agentic) và AI tùy biến [16]. Yahoo Finance (13/12/2026) phản ánh các doanh nghiệp AI trên thế giới đưa tác tử AI lên số điện thoại thực qua giải pháp của Telegent [25]. CDOTrends (12/12/2026) dẫn báo cáo của Gartner về xu hướng công nghệ 2027 tập trung vào quản trị tác tử AI [35]. Cùng ngày 12/12/2026, Founder Institute chia sẻ triết lý khởi nghiệp kỷ nguyên Agentic AI [34], còn Atos khuyến nghị thay đổi cách tiếp cận quy trình khi ứng dụng công nghệ này [36].\n- Bằng chứng định lượng: Chưa tìm thấy nguồn xác nhận (tiêu đề các bản tin [16][25][34][35][36] không công bố số liệu thống kê chi tiết).\n- Insight xã hội/khách hàng: *(Diễn giải)* Khách hàng và đối tác cần một điểm chạm đáng tin cậy (như số điện thoại liên lạc thực tế) khi làm việc với các hệ thống máy móc có tính năng tự ra quyết định độc lập.\n- Câu hỏi nghiên cứu tiềm năng: Sự hiện diện của tác tử AI tự chủ (biến độc lập) tác động như thế nào đến mức độ tin cậy dịch vụ tài chính của khách hàng cá nhân (biến phụ thuộc)?\n- Hàm ý kinh doanh: Thiết lập cơ chế kiểm soát dữ liệu chặt chẽ và tích hợp số hotline định danh rõ ràng cho các kênh giải đáp hợp đồng bảo hiểm vận hành bằng AI.\n\n#### 2. Tiêu dùng xanh gắn liền áp lực minh bạch, chống tiếp thị xanh sai lệch · ●●○ Trung bình\n- Diễn biến: Báo Hànộimới (12/12/2026) phân tích sức ép đổi mới trước làn sóng tiêu dùng xanh [26]. VietQ.vn (13/12/2026) đưa ra cảnh báo về các hành vi tiếp thị xanh không thực chất đánh lừa người mua [19]. Tại Hải Phòng, VOV.VN và Vietnam.vn (11/12/2026) thông tin về việc kết nối nông sản an toàn và khai mạc hội chợ tiêu dùng xanh [37][39][40]. Vietnam.vn (11/12/2026) ghi nhận thương hiệu nước uống lâu năm làm mới bằng định hướng xanh và bán hàng đa kênh [38].\n- Bằng chứng định lượng: Thương hiệu nước uống có lịch sử 34 năm tiến hành chuyển đổi (Vietnam.vn, 11/12/2026) [38]; các tỷ lệ định lượng khác chưa tìm thấy nguồn xác nhận.\n- Insight xã hội/khách hàng: *(Diễn giải)* Người mua ngày càng có ý thức về tính bền vững nhưng bắt đầu hoài nghi và đòi hỏi tính xác thực cao hơn đối với các tuyên bố thân thiện với môi trường của doanh nghiệp.\n- Câu hỏi nghiên cứu tiềm năng: Mức độ nghi ngờ tiếp thị xanh (biến độc lập) ảnh hưởng như thế nào đến thái độ của người tiêu dùng đối với các sản phẩm tài chính xanh (biến phụ thuộc)?\n- Hàm ý kinh doanh: Đội ngũ bán hàng khi truyền thông chiến dịch bảo hiểm không giấy tờ (paperless) cần minh chứng rõ ràng việc cắt giảm tác động môi trường thực tế, tránh dùng khẩu hiệu chung chung.\n\n#### 3. Tiêu dùng thông minh, thực tế hóa chi phí thay vì chạy đua hàng hiệu · ●●○ Trung bình\n- Diễn biến: VnEconomy (14/12/2026) đưa tin tình hình kinh tế ổn định thúc đẩy tiêu dùng thông minh [1]. Vietnam+ (13/12/2026) phản ánh người tiêu dùng Trung Quốc giảm mua sắm hàng hiệu để chuyển sang áo phao phân khúc bình dân [18]. GenZ Việt (12/12/2026) đặt vấn đề so sánh giá trị sử dụng của dòng máy điện thoại qua sử dụng thay vì mua mới với chi phí cao [31]. Vietnam.vn (14/12/2026) ghi nhận nỗ lực giữ niềm tin mua sắm trong mùa giảm giá cuối năm tại Thanh Hóa [3].\n- Bằng chứng định lượng: Mức giá hơn 14 triệu đồng cho một mẫu điện thoại cao cấp thế hệ trước (GenZ Việt, 12/12/2026) [31]; các số liệu chi tiêu khác chưa tìm thấy nguồn xác nhận.\n- Insight xã hội/khách hàng: *(Diễn giải)* Người tiêu dùng chuyển từ nhu cầu thể hiện đẳng cấp qua thương hiệu xa xỉ sang tối ưu hóa công năng và bảo toàn ngân sách tiền mặt.\n- Câu hỏi nghiên cứu tiềm năng: Xu hướng tiêu dùng thực dụng (biến độc lập) tác động như thế nào đến quyết định lựa chọn gói bảo hiểm kỳ hạn thay vì gói bảo hiểm liên kết đầu tư phí cao (biến phụ thuộc)?\n- Hàm ý kinh doanh: Đẩy mạnh tư vấn các gói bảo hiểm thuần bảo vệ với mức phí định kỳ nhỏ, minh bạch bảng phí để đáp ứng tâm lý tối ưu chi tiêu của khách hàng.\n\n#### 4. Trải nghiệm tiêu dùng lễ hội định hướng bởi cảm xúc và xu hướng mới · ●●○ Trung bình\n- Diễn biến: Đơn vị nghiên cứu thị trường Circana (13/12/2026) nhận định yếu tố cảm xúc đang dẫn dắt hành vi của người mua sắm mùa lễ hội [24]. Vietnam.vn (14/12/2026) ghi nhận trào lưu Giáng sinh Hồng (\"Pinkmas\") xuất hiện năm 2026 [12]. Tạp chí Doanh nhân trẻ (12/12/2026) phân tích sự thay đổi trong hành vi mua sắm Noel [29]. Vietnam.vn (13/12/2026) nêu danh sách các trào lưu thời trang cần thay thế [22].\n- Bằng chứng định lượng: Danh sách 6 xu hướng thời trang nên bỏ lại trong năm 2026 (Vietnam.vn, 13/12/2026) [22]; số liệu chi tiêu mùa lễ hội chưa tìm thấy nguồn xác nhận.\n- Insight xã hội/khách hàng: *(Diễn giải)* Người mua sắm tìm kiếm sự giải tỏa tâm lý và trải nghiệm mới mẻ, khiến các chiến dịch mang màu sắc độc lạ và khơi gợi cảm xúc cá nhân tạo được sức hút lớn hơn khuyến mãi đơn thuần.\n- Câu hỏi nghiên cứu tiềm năng: Yếu tố kết nối cảm xúc trong chiến dịch tiếp thị mùa vụ (biến độc lập) có tác động ra sao đến tỷ lệ chốt hợp đồng dịch vụ dài hạn (biến phụ thuộc)?\n- Hàm ý kinh doanh: Xây dựng thông điệp bán hàng cuối năm tập trung vào sự an tâm và tình cảm gia đình thay vì chỉ dựa vào các bảng minh họa tài chính khô khan.\n\n#### 5. Định vị sự nghiệp và trách nhiệm cộng đồng của thế hệ Gen Z · ●●○ Trung bình\n- Diễn biến: vtcnews.vn (14/12/2026) đăng tải phân tích của CEO Trang Đỗ về phương pháp phát triển sự nghiệp cho Gen Z [6]. Cũng trong ngày 14/12/2026, vtcnews.vn giải mã danh sách từ khóa tìm kiếm phổ biến của Gen Z [7] và đưa tin về nữ Gen Z tham gia lái xe vận chuyển bệnh nhân nghèo [8]. Báo Hải Phòng (13/12/2026) đưa tin về việc thanh niên giữ gìn nét văn hóa địa phương [20].\n- Bằng chứng định lượng: Danh sách 10 từ khóa tìm kiếm nổi bật của Gen Z trên Google năm 2026 (vtcnews.vn, 14/12/2026) [7]; số liệu nhân sự cụ thể khác chưa tìm thấy nguồn xác nhận.\n- Insight xã hội/khách hàng: *(Diễn giải)* Người trẻ tìm kiếm sự cân bằng giữa mục tiêu thu nhập cá nhân với các hoạt động mang lại giá trị nhân văn cho xã hội.\n- Câu hỏi nghiên cứu tiềm năng: Định hướng giá trị phụng sự cộng đồng (biến độc lập) tác động như thế nào đến tỷ lệ gắn kết với công việc của tư vấn viên trẻ tuổi (biến phụ thuộc)?\n- Hàm ý kinh doanh: Thiết kế chương trình tuyển dụng đại lý trẻ gắn liền với các hoạt động bảo vệ an sinh cho người yếu thế tại địa phương để thu hút nhân sự Gen Z.\n\n#### Tín hiệu yếu cần theo dõi\n- Tập đoàn Mitsubishi tham gia hỗ trợ chiến lược cao cấp hóa và đổi mới sản phẩm cho Masan Consumer (Vietnam.vn, 14/12/2026) [5].\n- Xu hướng tiếp cận xe năng lượng mới và di chuyển xanh mở rộng đến thị trường khu vực Tây Nguyên tại Đắk Lắk (Tạp chí Doanh nghiệp và Hội nhập, 14/12/2026) [2].\n- Ngành thủy sản tại Lâm Đồng chuyển đổi sang chế biến sâu nhằm gia tăng giá trị sản phẩm (Thuonghieucongluan.com.vn, 14/12/2026) [4].",
+      "sources": [
+        {
+          "title": "★ [1] Ổn định kinh tế thúc đẩy tiêu dùng thông minh - VnEconomy (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wZmlBdWZkZDI5QUhqSDE5Z2pIYzkzMW1pM1d0dnl3My1ZUmN5cnVHUi1QNjFfUFEyTnp3U2ptMDdoZ3FFSkxoUnZYMjdOZWZsYjhTWURHdnJ4Y1RYWE4tbElBalU1bEVUVHltREo4UWJZWmlQZG15NU9n?oc=5"
+        },
+        {
+          "title": "★ [2] Người tiêu dùng Đắk Lắk trực tiếp trải nghiệm công nghệ ô tô năng lượng mới và xu hướng di chuyển xanh - Tạp chí Doanh nghiệp và Hội nhập (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYVo5MjNpR3o0emU1Zm42eF92aTJ0akp4UDhNcFBaRHBfNWtYNG1yVGxVNEMtQjBncWJuSnVKaGxqVnJBWllpX3NZc2J2M2NlU3pTMXg2VTN2MlpnZHd0eTBQdXBicWVYTGhWemtidGlaZ3pkVnlQVmpGRGNwbHB1UFRVNkNIajVLNjBFU1pfYXh0dDFTWEdsME41WUdGSkg2Qnc0TVZpWGh2bEE1S0hVUVcxWEJyMW0zaHZBX3VtczR2VkFrSW1wUFYtQVg2MVI3Q2NMckFjQ281Vkh5?oc=5"
+        },
+        {
+          "title": "★ [3] Thanh Hóa: Giữ niềm tin người tiêu dùng trong mùa giảm giá cuối năm - Vietnam.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU09lenJuU1ZHUGh2aGlJZGRieW1nalFkR3ZHOGtrR2FHTFZsQTRCZ0lXZ1VkVHR4VEE3VHVwbUFERkpiSExKX3ZpeExfYVpxY0ZvR0RMamlYNjg2NjlFRDI5cVpxNTFiUE04aGUwYktidU0yenBfQjNtM0duVUlqVHdsWDlkd3dtM3NKMEdJXzA2WmM?oc=5"
+        },
+        {
+          "title": "★ [4] Lâm Đồng: Thủy sản khô chuyển hướng chế biến sâu, nâng giá trị sản phẩm - Thuonghieucongluan.com.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2Q5bUx1RmcyVzRfY092NnV6MlBEV3JzVWlTSTA0NXVzWjdLRlg3SThJR0MxRE4zRzFGU1pPSXVHaFdTZlhGMWVzX3BwU0M3VXBvaklZY0tycDN5VGpqVHVIQXU1SnVPNmhKQkk5Nkc3b2ZtRmo5WndBTmQ2dE1GWGRUdk1SUTBJeEdQSkZBamFMNC16SEdZQ24yN1ZJNnZ1aEhpN2p1NVhVaVlpS21Vbi1JcHJzVEE?oc=5"
+        },
+        {
+          "title": "★ [5] Cao cấp hóa và đổi mới sản phẩm: Mitsubishi tiếp sức cho Masan Consumer - Vietnam.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRnpNOC02MmFQSzd3OTZNcFRrMVZpcEp6NVJqeV9PM1pzNjNLSmxOT2pLQ1p5UkVZYnRmR0txOVNNZll3aHhObEpuNEFQREY2bzR1RmhpdHB4NUZTNTYwWFN5OW0wd2hJMTJrb0F0SXJTVDBkUVNBekxCUnhYV05Xbk5mV3o2cHFuT2JwekNCZV9hbWNQLVVIWA?oc=5"
+        },
+        {
+          "title": "★ [6] CEO Trang Đỗ chỉ ra bí quyết giúp Gen Z bứt phá sự nghiệp - vtcnews.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMTk1ejJsS1lHS2gtOVVxOGxlem9EVHJ2SFNXbldvcnF5azVTQmpBd1ZtLTBFcmRjbkdmR0FXeGJHQkZjUFVnVHVQVGFCZ29XZkd1VWp3ekItZ1NLTjZvWFRrWjhwcEJZYU5lcERxOUxmV254cjEwS3FGSlF6M3hMd3oyUndycjFrQUFMN3pxSHlnaWxDQlE?oc=5"
+        },
+        {
+          "title": "★ [7] Giải mã 10 từ khoá được gen Z 'bùng nổ' tìm kiếm trên Google năm 2026 - vtcnews.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnR5cUQzeDMwbTZ0ZTZQdndSS1FYYXB2NlVKMFloQTBLM3ZJaFdLcERMcVp1VTVNZWt4Uk1IMHBsUTFQcGpjbkZBUjZMZk9GSnZxMmlaa1JUOXpsYVotMnVUR0lGRXBZRVlpT092UlJsd2pPQ3lNVTFoNEw5NDVXamxzTzduOVotbnpoRHNZU2p3d0xtSDM0MzZ4cmhzc3FuemUw?oc=5"
+        },
+        {
+          "title": "★ [8] Cô gái gen Z rủ bố lái 'chuyến xe 0 đồng' đưa bệnh nhân nghèo đi viện - vtcnews.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2VjVzVjNjVscVVrLVhhNjdVX1J6cWhiUjdCY25pNjgxN21ycnU2QmFHSzY5VWFiRHdldDJhVHB6NDM5NWU2dW9ReFh3NEdPWEg5czNweFA0emlkTTc2UlVsdmt3bUFQWGxndGJxYWJyeHI3S0FULVhVd3N1VlZiVDQ4V3ZnUVQteHJNdXdRLVZNU0dEMWFLMHMxZWRuNk9KMGpJ?oc=5"
+        },
+        {
+          "title": "[9] Cô giáo yoga gen Z ở Hà Tĩnh đăng bụng bầu song thai hút triệu view: Bụng lớn, rạn chằng chịt vẫn thấy mình xinh đẹp - Eva.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdERCcEU3ako4c0hJYnBVYWR5WnRUbW5xN242bFRvLW4xSmtwTU1EeDNBdnRuZGRneDNOREJXR0xFUkRWenJfQUJCbkRjV3p1dVRTX20zdlpGUlVKOWNOTEdGMTlidHNxbU5BX2dMbGg0Y3FxZTVXNTNUUnpwc0xNb09paUxmblBYYWVWLUxXRTFRYlF1SmpFcWdvTExySHBPWDItY182QVhvNXE1ZzVGTWJuRTRTRDBySDc3SjN3WjVqQ0FpS3B5WU5NMjJHNmhzT1h1ZlA2WkJMUFpJbFZHZTdwU083ajQ?oc=5"
+        },
+        {
+          "title": "[10] Công nghệ 14/12: iPhone 21 Pro có thể chống nhìn trộm như Samsung - vtcnews.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMlo4OXVicUVCeEtWMVhLTlVNYTM2c0I5bjBuRi1xdkdCUTVMdFdaX09vMk5BNXhiZWVtX3p4T19KbG9aMXVXYW9WVThVR0pUdHRid01mZzE2dWl2czhfV2xHUlJiUzBJTVN3VXZRb09jcWpXeHk3Z0tyT0NrUUVPZHJJSmVCZXgwWkdoY081OFNVS2JDUHpiRExxYTl3OFk?oc=5"
+        },
+        {
+          "title": "[11] HONOR X10 Note: \"Smartphone lai tablet\" mở đặt trước - GenZ Việt (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkX1VCOWdaQjlJdU5jdzRMdTYyak5mdUtUU1FxcmdJZktHaVZENmw1VzdYTkV1ZTZJam9VVFhBSTdvVkxObHJqMG1XNDcxbHBpbGhianNjWVEwYkp5S0tDZHpLQTFuWXI3bzJvOWxYRVZrNDQwaE5xaFNB?oc=5"
+        },
+        {
+          "title": "★ [12] Pinkmas - Cơn sốt Giáng sinh Hồng của năm 2026 - Vietnam.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qMm1TVEhJVWJWVzdMTms1OWhRN1lTUzhGUktadk92anpaakNweGlGQk9pQ2tHTTYwbGNTVzk1Y3YzSmpDSjBWRUVMVk91QXIxMVpUYmYyb1dvRmpvTzdvT09pZVNyR2VZbEhKcmZ1dkJpX2E1WWc?oc=5"
+        },
+        {
+          "title": "[13] Bà nội xin từng suất cơm từ thiện, dành tiền chữa ung thư cho cháu gái 3 tuổi - vtcnews.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUU5RUg2a3pndlhxeGszT1JKM1J0UUtidUttTEFKTmVJeDVJY1k2QU9iSUp4T2E2eDc4Y19KNlhRM2ZyWWk2MFZhbTVDTmpwdGQ3aG1vVlB4UWtWMGRYRVhqTUoxbmVHYkhOdXNDLUp2ZGY4Ml9RT25TdjFlN0J1V1FHRWFBWFlhYjNfaXdJSDJGYnc4MFY3c1NTdnI0WVZ1TXdfZDNaaFVINDJmQlBZ?oc=5"
+        },
+        {
+          "title": "[14] Tổng Bí thư, Chủ tịch nước Tô Lâm phát biểu tại Diễn đàn Công nghệ Toàn cầu - vtcnews.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVp5LTJnM0drSWZoajRNbnk4ZlotY21QNG9Fal9PQ3ViR0g0NG9HcV9wdjViTTNaQVVOSlFKc3lnNG9tLVhXWGMtX1l1R2xXdnFmMk5LRG5PVjZpRDYxaDJlSDBTUlZTcktncE5QOThhcy1kaFgzU3JtN29WZ2hMZkpaRHJRMEp6T3pPY1l0eXZkZEk3YS1BbThfYXBPNWIyUEwzOU9lTmI4d1Fr?oc=5"
+        },
+        {
+          "title": "[15] 2 cô gái Việt giành Huy chương Vàng tại 'Siêu trí nhớ thế giới' 2026 là ai? - vtcnews.vn (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFJtMHlpTzRGZTJITDliSWx5OHFRdVVLbURudmJNUzFRa29PQXZHX29RbHRNRXNqYkVGMWJQRlpXbGExcUFKVndMaTBCWUFuMTlsNGxyQkd0VlJkSTkwbGx6NFRMbTdSX3M0dUdWbkFya0NnenVvWU5rY2Y4ajMycHNVQjZSajhOSXFENTlqWVZqbjRObExqVU9RSnFfWDVrMUlnSURYTXFCdw?oc=5"
+        },
+        {
+          "title": "★ [16] Chinese firms lead in agentic and custom AI adoption, survey finds - www.theaccountant-online.com (2026-12-14)",
+          "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXhmbWZldllLSHRwd3gzN2pnSGlJZFJicV9Ha1dTZGlVLWRucEhyeFdqd2l6aDNUOElaQVlrUkhpYThrdGxZeDZJQnhmNGM5SkFKYUdzejBNVUp2UldnNVN6VVZQWXlSLVhUVlczTnY4b3ZGemlnYmdKalNvQU16cmZaSGxHRjljcHVzVG1hS3BlUU8ydWg0RmdlOHhNdlpSZHF6Ym5SdmJoUUdP?oc=5"
+        },
+        {
+          "title": "[17] Đưa hàng Việt đến gần hơn với người tiêu dùng trong dịp cuối năm - Báo Phú Thọ (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenNmbGNmdk9idUlHdWRLOTZLeEZTcnpwZWFzVGktVkc0dXBHNkxSdEItemJ5UlREUkoxdm9TVUlqRlVyMXBPdkRNRE1JRkpHZXgwSDFHNkFIUjh1WnFqNGxZcmEyRmtTWkpWMWFoM2JQSk40N0doSmIzbGhldkhfbWtwX1h6WnY3d3k5eHVZOHNqU29OeXJISUdfVy0?oc=5"
+        },
+        {
+          "title": "★ [18] Hết thời chạy đua hàng hiệu, người tiêu dùng Trung Quốc chuộng áo phao bình dân - Vietnam+ (VietnamPlus) (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV3QtdVJKeW80dTJRMjk3OWxvaWg3cS1CMW9aNlhEbkFmUXdVVDdKT0pBUG1CT254YnVqdE9pQkhpeDlueWFocHpBUF9ETExoU1dadXI0aXpvMmNLb0p4bGVwUk1mWk9wdGF6QTNiZHJITXExTTEwdDlZS2Q5dkhBeHE2dFYtWExEQzUtTUxrVjdoYmtBMjd3cS12b2ZrRFl2cURMVVdObHpEUDFMNFNJMk9TSE9qMkdqa2ZQWmZR?oc=5"
+        },
+        {
+          "title": "★ [19] Cảnh báo về tiếp thị xanh không thực chất, đánh lừa người tiêu dùng - VietQ.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRS1qMVYyRkFsLVFwNlk3RGliaWV0c0pMUFo2MWNpY2pUQ2pxdTJiVmxPbE1LZUFEZXVKVW41emZVcVpPMGJJMm56UjVOZFFnZFJBbGd5VXBsNE1DVkZFYWdtLUZXN0ktdDk3bHdfdmloQXpXbUE3cDRReHVvMVRKOTJSMldmenY0WFB0Q2hXX3RBeE5QZDV1VXVsTFg?oc=5"
+        },
+        {
+          "title": "★ [20] Gen Z giữ 'chất' Hải Phòng - Báo Hải Phòng (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wRmcyRFY2ZmZRU1lWYnBoY0dIVXNha1RTR0hPdE9pY2RIcTFxWkpGREtUMXdkcTE1SWxheUkteWZod05GTFNjWU1xUWJURmlBbUtWNWVZWUM1T2RHb3QzdWJWUHRZSVZmM1A0?oc=5"
+        },
+        {
+          "title": "[21] Hướng phát triển mới của thời trang và điện ảnh - Vietnam.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIMlFrdWRXdU5PX0Jic09LcjFwT3EyT1RpZkVfRGFSSlBmbzNfV25ZV2RSc1k0NGxiRnBWeTNzMWhFVGVVektYMUJBM1lTckVrcnRNV25PUXl0cl9hTVlweUF2dGZjYThac0NUeTJOU1Z5YWpnUFlvMzlR?oc=5"
+        },
+        {
+          "title": "★ [22] 6 xu hướng thời trang nên bỏ lại trong năm 2026 - Vietnam.vn (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kSUdzQy1kdHM4dk1YT1FwaUYteFBpTlpmS2hEQzE4M1h3UzBwVDVZVHgwRjY4UFBnNlROdlZuNll4d1B1ZWNRZXVyT0ZUQVN2UkZTZG10aUxRV1VROERPQVN2N0p1SExwN1QwTmN4NlVBWjNBVFlkMUVn?oc=5"
+        },
+        {
+          "title": "[23] Laisha D.A.M trình diễn ba bộ sưu tập tại Tokyo Couture Fashion Week - Phụ nữ Mới (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNVJqVkJFZDM4QzZqdmcxemNmQmg4X2p1bm1PTjdaaHQxckxHM18yVTIzeEQ0Rldpb1EzRDhQUTJMaXA5SldlTTJBamZ1WkJkc3ZhZHczbGl2QUZyak9ZelhYRDhwRFN4MmFYTmpKYXhUc1NlQ01BSWZjMDZuTHVjWTJTSWQ2bU15cjdKZWtVU1B1MXRTZ1hTUnIzLWFkMFNBR05ad3V2ZEc1aWpSX0JucklsY1BqZlJlTVAzZnBXRGlmUQ?oc=5"
+        },
+        {
+          "title": "★ [24] Holiday 2026 Trends: Emotion Is Driving Shoppers - Circana (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUHFoam1qcFRETTgwbExjaE5GX2ItRldreDhlcnpDYnEwTlRCMW1QUHFFY0JsRnk5WHI4QXc4UnB5bEF1YWw4M0ZqcXNRRXpRUnJ0cG4zVTlZelFoczl0MUtFcHJSR3FZQ3dLV3p6emdLZnNHMTMxNE9mME5ud3ozQzk5akhQMTEtc0dkbXZ0OHl1WTh4eTlJb2pqOHlrLVh5?oc=5"
+        },
+        {
+          "title": "★ [25] Agentic Companies Expanding Worldwide Are Putting Their AI Agents on Real Mobile Numbers People Can Trust, With Telegent - Yahoo Finance (2026-12-13)",
+          "uri": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmNOWU50dUcwR0JUcDJhWnlYRWx6SkwxeTlaUWZIam9vQmI5and6Z0RWN2w3N1RRbjh5d2E4ZW5FRzlaYzM2UUg4VzctNzlDX1UyUjJBYmxJYXdTN0VUU19BVWV1VGcwdnpTOGd6dkVSLVJyWjJhb2ZjTjcwQXVxcVRqeXFhdnRUeTNBMXhVS3VkVWhVY3NIR1R4TElOeHBXaHg4T1Zham1QMFFXU2c?oc=5"
+        },
+        {
+          "title": "★ [26] Tiêu dùng xanh: Xu hướng và sức ép đổi mới - Báo Hànộimới (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ydmg2N1FrekFCRzUzQ2djX2JhT2xydlptQ0EyQkxEaE1scTdHeTFhZWFNQ1VaTlZJbG5RZWZVbU40c2ZNb2JqQndkTXNMd1NFOEdCc1BfMzBkNWx2OTVUOER0V0x5Nmk3QVNMdUpjUEZMVWhZMG43UXlhNVFnbjQ?oc=5"
+        },
+        {
+          "title": "[27] Khi thương hiệu công nghệ bắt nhịp xu hướng để đến gần hơn với người tiêu dùng - thitruongtaichinhtiente.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaEJyTE8yR3B6bmdlYjA3WExNa09HZ0ZpQ1RjOHROYWtsTjhrbHB6dHRGU1RiemxhbklISUt5T1RUQWd0aDN3dzdwUkphVjUwdE9tZHZRc1dBZGNIT2NNTW43Zkg5UVB0dXc1cFJtZEdBaUVIWHlnWkd0ZEFRbUlxMHhSZ19Rd0ptdUZEd3dEU3FoMVpFLTFFb1psVWgyNVVEcnFVMnlsSU9xZ1JxbmlETm55R0dhN0ZkMTg0NXk2SkpLZw?oc=5"
+        },
+        {
+          "title": "[28] Đòn bẩy kích cầu tiêu dùng dịp cuối năm - Báo và Phát thanh, Truyền hình Điện Biên (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EQThYN3JfODdvblp5bHFkX0F0NExKVkdpS0lnZ3dqTnlhcnRBeTAzaHZRNGtabk1IWEVHMkFsSDF2bDJmdWkzOUNhemhfRHJVdUxjenRuVjJYNXJEVXZPQUpkUlctakVNR2RCNkxMMWJycG1XWDNQbWotZnhRaGs?oc=5"
+        },
+        {
+          "title": "★ [29] Xu hướng kinh doanh và tiêu dùng mùa Noel năm nay có gì khác? - Tạp chí Doanh nhân trẻ (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUJQY3hUOExseTA4Ml96RlVEUFhtVERfa0piS2JWSlQwaUUxVWYzVVFGaHE4bGJMSzFCRHNtUFl2WHo0RXJkQVpQX1dIUDVRN0JEeWJUY0FTTW1sbWU1aDBsZ29YZG56S2dvWXlHcUNwcnVhVk1jdlc0a01oN3FWMjJLdUNxMjNmY3VPazIzMURGbXZQWlBXTDRQQzcwM1V0d0E?oc=5"
+        },
+        {
+          "title": "[30] Hà Nội lan tỏa mô hình sản xuất xanh từ các làng nghề truyền thống - Vietnam.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUJZamMwR2FWQ2hjNFkzaU9oSFk0VXVQc1lEclNZcXFSeWZqa3hZVzFkbXlKR08wMXZTSFpyVlNtZWp2QkhEeUhqWGNuOWRVUUxSVnhvWUpXQ0tWTTRtaGhmd2p1anQ2T1hRUVk2RE5KdXphZFJ4ZnJRbmwtemNGZEtzaWhtMlJPbnUzWlZlUkJ1T0k?oc=5"
+        },
+        {
+          "title": "★ [31] Hơn 14 triệu cho iPhone 15 Pro: Món hời hay lựa chọn lỗi thời? - GenZ Việt (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95SV9mblhYOWNzd0xpR3ZlNlNZeHVXZW5MZGhJMEpzRXk3T3pvNkN6UmdaWWhkWERDWGFlOG5PSzkzMjhJUG9iSmVXck9PdnFVREdLb1JTMmFSNXhhc3hxM0VBVUJuWnhiZ1BpdVJnOGIzLWZqWEw0a21IdjUyQQ?oc=5"
+        },
+        {
+          "title": "[32] Galaxy S28 Ultra sẽ mang tới thay đổi cực lớn - Tin tức 24h (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFZRdklzS0lnUHN0YnA5TVF1eG5WSXRDazNiUUxUM1JrRHpubVRMY3ZxMFNLYkpXTXFraTB0bDE5ZWROM1pGeVhCMXpRZXJKcG1vN2RsdDBMM2RoUmxLVzc1Z3Y0VFhhTWdWbkZ6bUIwWHpBbHh2cWZQb1dNU2w1RWpELVd1eXZ3TGxMSHlmWVN5U0U1M2JvTVduQ21MM1JDVS1zb3FTazI?oc=5"
+        },
+        {
+          "title": "[33] Nghịch lý máy đọc sách Kindle - Vietnam.vn (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YSkhESFZVX3A1aFhUM2pWMmNrWnlQcE0xa2ROczc1M3RPOUk0YmdjSWMwT01QQ3JXLUpjVGdNdkt6d0U5eWxaMEVvbjg1bkVCRVE2UVZKeWk4WlRKcXQ3VXBR?oc=5"
+        },
+        {
+          "title": "★ [34] How to Build a Startup in the Agentic AI Era. My Philosophy for 2027 - Founder Institute (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OalR3WEtHNWY5RHhFOWJBTkc4anZSRktzSGo1WnQ2cm5nQTZidGxTQ0t1RDVoR2diQXFKZk1iQV9ndmlCc3A0dElEREdsU0tsTnR0T1pNMFYxbEJEYm9YNVE4dG1hamduTmtEWnlCQUhla2JzLUtYTUV6R0tVeUU?oc=5"
+        },
+        {
+          "title": "★ [35] Gartner’s 2027 Tech Trends Turn To Governing AI Agents - CDOTrends (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ3lLUUFwSVp6aTUzOXBhN09NdDI3LW9GYk5jUjMyZFViYXpFMVhqd2hDcklUVDYxeVUzOVlsWlUtZXpHa0gwT1RhdV9kYzRSSWoxdlhHd3VJRkRkcm1GMnMzVmhBSDVKVkF5em94aTloa040S1V4TUNGaXl2WDVJOWk1WE5TcU4tOHFrZndWcXc?oc=5"
+        },
+        {
+          "title": "★ [36] Stop automating yesterday's processes with tomorrow's AI - Atos (2026-12-12)",
+          "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmNFTlFINUJEVDVYNFZ5YjF4Vk1jZ0RhV3VzOXM0RFdTM3lhZVlUYXM5Rm1PZU11Smt5WDhvR1JzU3o4ekhSYkYzb1JsWGZOeWdNcnhjeTNKV1RmbnE3REo4U296QzltRlNhX05NM2dfX2ozOHZyMnBJYWt4NDctakdyNW1lb2VmMWVXOG51cDRrLXZnM3c?oc=5"
+        },
+        {
+          "title": "★ [37] Hải Phòng kết nối nông sản an toàn, lan tỏa xu hướng tiêu dùng xanh - VOV.VN (2026-12-11)",
+          "uri": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMTMyeGVJM2g0MkJRNE1qbHRPQXp4ekIwWm80WkhFRXluZm0yY1pvOVpmaS05Y1VuVnYzeU1jYkY1eTl3VlYwZGhib3E0OXIydndUOURQSHVmckpUN3JvM0pkVnIwZVJScm9zZm5WVGk1Nlo4X3RVM0RVbjB5NU1QYlItTlJFeHlzOW9zb2EtVHprMlZVUGJRbVJ5Um5XaWlqUXU3M0w4Q2k?oc=5"
+        },
+        {
+          "title": "★ [38] Tiêu dùng xanh và bán hàng đa kênh: Cách thương hiệu nước uống 34 năm tuổi làm mới mình cuối năm 2026 - Vietnam.vn (2026-12-11)",
+          "uri": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZDJmVzltb05oZW5raTZfQnFXejdqcXViMTg5Zlh5b21FcmQ4Sk5ITXUtU1VfRzBVVlo4SEdKM3Z0eThXeEtCd3ZZSmNDZWs0LUNKWmdXVEpSLWhQOEx4MnZ4NklDbkM0MVlXdjJ1NDVFdmpuaktHR0pHMGNybnl5N3dUOUgzYVUxOGdpMzVtdlhfMUh0R1RaZnFNcVdKd0sySTB0Y1o3VjIyQ3JrLVZCLXlBa3NQUktIam1yTElEMjk?oc=5"
+        },
+        {
+          "title": "★ [39] Hải Phòng khai mạc Hội chợ “Tiêu dùng xanh - Nông sản an toàn - Bản sắc vùng miền” năm 2026 - Vietnam.vn (2026-12-11)",
+          "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0w3UGoyQXBCSUR2YzFNVlAwOUYxRmFRX21mMW04U2xWTk50UDM2OG05dDVHb0lvUzVBT0FQaGhzTUpJUnNpN3k2YURmOE96Nk56LUNCY2tSWXJrOVZmMU9hQldlN1dMOUQzZGY3LS1oRUliTFI3M1o4QklsRVN1Y0ZDeUczeW1NUnpDRU9KUVMxSHZsX2g0RXl5cWp2ajhyMlhXZWtBNVU1by1O?oc=5"
+        },
+        {
+          "title": "★ [40] Hải Phòng khai mạc Hội chợ “Tiêu dùng xanh - Nông sản an toàn - Hương sắc vùng miền” năm 2026 - Vietnam.vn (2026-12-11)",
+          "uri": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1NBT2J4dURzcjdPQnhEek5CWXB4VTFUbS00NlJ3Y1AwRk5ZLXZibU1RZHAzZEZxc3lqcV9qcE9qTHRNRTZWQTZ2WWNyZ3JlLTVnRW5BZUxYOWFTZzZEdW04SGU3ZGZfWWRlSHgwTzd3Snc3dlN1dWpVa2ZmWUROUGJmZTItaW1yejFYZHNNS242bnVwenZJVmI3LUZKdXVBNS1ON2NMT3NGWDMxZVNF?oc=5"
+        }
+      ],
+      "search_queries": [
+        "xu hướng tiêu dùng",
+        "thương mại điện tử Việt Nam",
+        "thời trang Gen Z",
+        "consumer trends 2026",
+        "agentic AI business"
+      ],
+      "n_items": 40
+    },
+    "growth": [
+      {
+        "query": "\"social commerce\" AND \"consumer behavior\"",
+        "series": {
+          "2020": 14,
+          "2021": 13,
+          "2022": 19,
+          "2023": 33,
+          "2024": 81,
+          "2025": 195,
+          "2026": 317
+        },
+        "cagr": 0.6934848475002615,
+        "rel_cagr": 0.5913152959345989,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      },
+      {
+        "query": "\"sustainable fashion\" AND consumption",
+        "series": {
+          "2020": 56,
+          "2021": 75,
+          "2022": 86,
+          "2023": 105,
+          "2024": 219,
+          "2025": 355,
+          "2026": 425
+        },
+        "cagr": 0.44679855125079704,
+        "rel_cagr": 0.35951181856739667,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      },
+      {
+        "query": "\"agentic AI\"",
+        "series": {
+          "2020": 16,
+          "2021": 16,
+          "2022": 24,
+          "2023": 78,
+          "2024": 188,
+          "2025": 2463,
+          "2026": 12270
+        },
+        "cagr": 1.7382234526701636,
+        "rel_cagr": 1.5730238273774737,
+        "cagr_window": "2020-2025",
+        "note": "Năm 2026 chưa trọn vẹn, không đưa vào CAGR."
+      }
+    ],
+    "top_cited": [
+      {
+        "title": "Impact of Influencer Marketing on Consumer Behavior and Online Shopping Preferences",
+        "year": 2025,
+        "cited_by": 170,
+        "doi": "https://doi.org/10.3390/jtaer20020111",
+        "source": "Journal of theoretical and applied electronic commerce research",
+        "openalex": "https://openalex.org/W4410581062"
+      },
+      {
+        "title": "Social commerce and buying intention post COVID-19: Evidence from a hybrid approach based on SEM – fsQCA",
+        "year": 2023,
+        "cited_by": 129,
+        "doi": "https://doi.org/10.1016/j.jretconser.2023.103548",
+        "source": "Journal of Retailing and Consumer Services",
+        "openalex": "https://openalex.org/W4386468616"
+      },
+      {
+        "title": "The effects of trust and platform innovation characteristics on consumer behaviors in social commerce: A social influence perspective",
+        "year": 2023,
+        "cited_by": 111,
+        "doi": "https://doi.org/10.1016/j.elerap.2023.101284",
+        "source": "Electronic Commerce Research and Applications",
+        "openalex": "https://openalex.org/W4380757864"
+      },
+      {
+        "title": "Developing trends in showrooming, webrooming, and omnichannel shopping behaviors: Performance analysis, conceptual mapping, and future directions",
+        "year": 2023,
+        "cited_by": 110,
+        "doi": "https://doi.org/10.1002/cb.2186",
+        "source": "Journal of Consumer Behaviour",
+        "openalex": "https://openalex.org/W4378905635"
+      },
+      {
+        "title": "Beyond likes and comments: How social proof influences consumer impulse buying on short-form video platforms",
+        "year": 2024,
+        "cited_by": 108,
+        "doi": "https://doi.org/10.1016/j.jretconser.2024.104199",
+        "source": "Journal of Retailing and Consumer Services",
+        "openalex": "https://openalex.org/W4405411743"
+      }
+    ]
+  }
+}
